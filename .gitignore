@@ -1,0 +1,32 @@
+# --- секреты и личные настройки ---
+config.json
+smtp.txt
+.env
+client_secret*.json
+google_token.json
+google_oauth_pending.json
+
+# --- рабочее состояние бота ---
+state/*
+!state/.gitkeep
+logs/*
+!logs/.gitkeep
+reports/*
+!reports/.gitkeep
+
+# --- переписка с поставщиками (персональные данные) ---
+Ответы поставщиков/*
+!Ответы поставщиков/.gitkeep
+
+# --- служебное ---
+__pycache__/
+*.py[cod]
+*.bak
+*.log
+*.laccdb
+.venv/
+venv/
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini

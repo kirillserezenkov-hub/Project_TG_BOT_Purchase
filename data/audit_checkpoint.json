@@ -1,0 +1,4665 @@
+{
+ "ASE Technology Holding (ASEG)": {
+  "kinds": [
+   "Корпуса"
+  ],
+  "link": "https://www.aseglobal.com/",
+  "status": "ok",
+  "hash": "642b27150acb1f495d745a1ba37687300ef418b4",
+  "length": 26823
+ },
+ "Addison Semiconductor Materials": {
+  "kinds": [
+   "Пластины"
+  ],
+  "link": "https://www.addisonengineering.com",
+  "status": "ok",
+  "hash": "c49abe6903e5189d3e5827769a3e55c70aed26f0",
+  "length": 57565
+ },
+ "Alpha & Omega Semiconductor (AOS)": {
+  "kinds": [
+   "Транзисторы"
+  ],
+  "link": "https://www.aosmd.com/",
+  "status": "ok",
+  "hash": "998dcf2a8516709ee8bab38176357e1c5b7f3711",
+  "length": 97431
+ },
+ "Amkor Technology": {
+  "kinds": [
+   "Корпуса"
+  ],
+  "link": "https://amkor.com/",
+  "status": "ok",
+  "hash": "71f6dcb69544ea1cbb2ee9ad694692b739d7cf6c",
+  "length": 16246
+ },
+ "AnalytiChem GmbH (ex-Bernd Kraft)": {
+  "kinds": [
+   "Химикаты"
+  ],
+  "link": "https://webshop.analytichem.com/en/chemicals/acids-high-purity/high-purity-acids-ppb/",
+  "status": "ok",
+  "hash": "ed7ff91b2d48c0acece38aa57551bfbbceba8e96",
+  "length": 62133
+ },
+ "Atomfair": {
+  "kinds": [
+   "Пластины"
+  ],
+  "link": "https://atomfair.com/shop",
+  "status": "ok",
+  "hash": "eef591d45960ffce4ed198387a31a3e98747a8a4",
+  "length": 167306
+ },
+ "Avantor (VWR)": {
+  "kinds": [
+   "Химикаты"
+  ],
+  "link": "https://www.avantorsciences.com/",
+  "status": "ok",
+  "hash": "316fa00fd8b8b5bbe7143775ec6cb1a8c70e6a17",
+  "length": 608
+ },
+ "BASF SE (SELECTIPUR)": {
+  "kinds": [
+   "Химикаты"
+  ],
+  "link": "https://electronics-electric.basf.com/global/en/electronics/products/selectipur",
+  "status": "ok",
+  "hash": "47dd63370f2ccd8455feb3505a3afa3c87727c0a",
+  "length": 304957
+ },
+ "Boschman Technologies B.V.": {
+  "kinds": [
+   "Корпуса"
+  ],
+  "link": "https://www.boschman.nl/",
+  "status": "ok",
+  "hash": "0e3c2529cd6564eae4ba28ef7d33a4b894f86d5b",
+  "length": 136207
+ },
+ "CMC Materials (Cabot Microelectronics)": {
+  "kinds": [
+   "Химикаты"
+  ],
+  "link": "https://www.cabotcorp.com/solutions/applications/digitalization/chemical-mechanical-planarization",
+  "status": "unreachable",
+  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain "
+ },
+ "Cambridge GaN Devices (CGD)": {
+  "kinds": [
+   "Транзисторы"
+  ],
+  "link": "https://camgandevices.com/",
+  "status": "ok",
+  "hash": "5628efa56bb81e8eacd622939346ba3d4b037e04",
+  "length": 12164
+ },
+ "Carl Roth GmbH + Co. KG": {
+  "kinds": [
+   "Химикаты"
+  ],
+  "link": "https://www.carlroth.com/com/en/inorganic-analytical-reagents/high-purity-products/c/web_folder_263776",
+  "status": "ok",
+  "hash": "2518be3ebbfe8c689d64619e8da68398ec7068b2",
+  "length": 27473
+ },
+ "Carsem (M) Sdn Bhd": {
+  "kinds": [
+   "Корпуса"
+  ],
+  "link": "https://www.carsem.com/",
+  "status": "ok",
+  "hash": "6ef8206bcac8171ab686cadd5ce08a54e7c5d401",
+  "length": 96261
+ },
+ "ChipMOS Technologies": {
+  "kinds": [
+   "Корпуса"
+  ],
+  "link": "https://www.chipmos.com/",
+  "status": "unreachable",
+  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Missing Subject Key Identifier (_ssl.c:1082)>"
+ },
+ "Columbus Chemical Industries, Inc.": {
+  "kinds": [
+   "Химикаты"
+  ],
+  "link": "https://www.columbuschemical.com/semi-electronic-grade-performance-chemicals/",
+  "status": "ok",
+  "hash": "8a4e66643914d08bbd0f83a2cb33f082a2f6a82e",
+  "length": 16300
+ },
+ "Contec, Inc.": {
+  "kinds": [
+   "Химикаты"
+  ],
+  "link": "https://cleanroom.contecinc.com/products/wipes/presaturated-wipes",
+  "status": "ok",
+  "hash": "a93a445fec711ad4c3c67c30309f262dbd30a123",
+  "length": 13691
+ },
+ "Diodes Incorporated": {
+  "kinds": [
+   "Транзисторы"
+  ],
+  "link": "https://www.diodes.com/products/discrete-semiconductors/mosfets",
+  "status": "unreachable",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ "Dongjin Semichem Co., Ltd.": {
+  "kinds": [
+   "Химикаты"
+  ],
+  "link": "https://www.dongjin.com/en/business/semiconductor.php",
+  "status": "ok",
+  "hash": "0b4ca52877013f6e4257a96b25ba1c94a9db0677",
+  "length": 4608
+ },
+ "EL-CAT Inc.": {
+  "kinds": [
+   "Пластины"
+  ],
+  "link": "https://el-cat.com/silicon-wafers-products.htm",
+  "status": "ok",
+  "items": {
+   "13664": {
+    "name": "Intrinsic Si:-, 12\", 775 um",
+    "price": "$420.00",
+    "qty": "50",
+    "diam": "12\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >10,000"
+   },
+   "13547": {
+    "name": "p-type Si:B, 12\", 775 ±5 um",
+    "price": "$108.00",
+    "qty": "50",
+    "diam": "12\"",
+    "material": "p-type Si:B",
+    "resistivity": "10-15"
+   },
+   "12682": {
+    "name": "p-type Si:B, 300mm, 775 ±1 um",
+    "price": "$200.00",
+    "qty": "33",
+    "diam": "300mm",
+    "material": "p-type Si:B",
+    "resistivity": "1-100 {7.29-11.42}"
+   },
+   "12913": {
+    "name": "n-type Si:P, 12\", 775 um",
+    "price": "$88.00",
+    "qty": "50",
+    "diam": "12\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-100 {5-75}"
+   },
+   "13710": {
+    "name": "n-type Si:P, 12\", 775 um",
+    "price": "$98.00",
+    "qty": "200",
+    "diam": "12\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-100"
+   },
+   "13139": {
+    "name": "p-type Si:B, 8\", 700 ±15 um",
+    "price": "$280.00",
+    "qty": "25",
+    "diam": "8\"",
+    "material": "p-type Si:B",
+    "resistivity": "FZ >3,000"
+   },
+   "8297": {
+    "name": "p-type Si:B, 8\", 725 um",
+    "price": "$78.00",
+    "qty": "50",
+    "diam": "8\"",
+    "material": "p-type Si:B",
+    "resistivity": "FZ 2,000-6,000"
+   },
+   "12852": {
+    "name": "p-type Si:B, 8\", 725 um",
+    "price": "$88.00",
+    "qty": "25",
+    "diam": "8\"",
+    "material": "p-type Si:B",
+    "resistivity": "FZ 1-50"
+   },
+   "13645": {
+    "name": "Intrinsic Si:-, 8\", 725 ±15 um",
+    "price": "$320.00",
+    "qty": "75",
+    "diam": "8\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "12621": {
+    "name": "p-type Si:B, 8\", 725 um",
+    "price": "$39.60",
+    "qty": "150",
+    "diam": "8\"",
+    "material": "p-type Si:B",
+    "resistivity": "10-20"
+   },
+   "13235": {
+    "name": "p-type Si:B, 8\", 1,000 um",
+    "price": "$88.00",
+    "qty": "72",
+    "diam": "8\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-5"
+   },
+   "12703": {
+    "name": "p-type Si:B, 8\", 735 ±15 um",
+    "price": "$58.00",
+    "qty": "50",
+    "diam": "8\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.01-0.05"
+   },
+   "13463": {
+    "name": "p-type Si:B, 8\", 720 ±15 um",
+    "price": "$48.00",
+    "qty": "50",
+    "diam": "8\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.005-0.010"
+   },
+   "12123": {
+    "name": "n-type Si:P, 8\", 890 ±15 um",
+    "price": "$28.00",
+    "qty": "137",
+    "diam": "8\"",
+    "material": "n-type Si:P",
+    "resistivity": "5-35 {25-30}"
+   },
+   "13764": {
+    "name": "n-type Si:P, 8\", 725 um",
+    "price": "$39.60",
+    "qty": "425",
+    "diam": "8\"",
+    "material": "n-type Si:P",
+    "resistivity": "3-10"
+   },
+   "13703": {
+    "name": "p-type Si:B, 6\", 675 ±15 um",
+    "price": "$148.20",
+    "qty": "25",
+    "diam": "6\"",
+    "material": "p-type Si:B",
+    "resistivity": "MCZ >5,000"
+   },
+   "13224": {
+    "name": "p-type Si:B, 6\", 650 um",
+    "price": "$380.00",
+    "qty": "1",
+    "diam": "6\"",
+    "material": "p-type Si:B",
+    "resistivity": "FZ 100-200"
+   },
+   "5325": {
+    "name": "n-type Si:P, 6\", 725 um",
+    "price": "$78.00",
+    "qty": "2",
+    "diam": "6\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 50-70 {57-62}"
+   },
+   "11507": {
+    "name": "n-type Si:P, 6\", 280 um",
+    "price": "$112.00",
+    "qty": "35",
+    "diam": "6\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 3-4 {3.0-3.3}"
+   },
+   "13410": {
+    "name": "Intrinsic Si:-, 6\", 675 um",
+    "price": "$108.00",
+    "qty": "175",
+    "diam": "6\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "13699": {
+    "name": "Intrinsic Si:-, 6\", 1,000 um",
+    "price": "$260.00",
+    "qty": "3",
+    "diam": "6\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "12898": {
+    "name": "Intrinsic Si:-, 6\", 625 ±10 um",
+    "price": "$130.00",
+    "qty": "70",
+    "diam": "6\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >15,000 {17,000-30,400}"
+   },
+   "12111": {
+    "name": "Intrinsic Si:-, 6\", 675 ±10 um",
+    "price": "$99.60",
+    "qty": "45",
+    "diam": "6\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >10,000 {11,000-20,000}"
+   },
+   "13155": {
+    "name": "Intrinsic Si:-, 6\", 3,000 um",
+    "price": "$320.00",
+    "qty": "14",
+    "diam": "6\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >3,000"
+   },
+   "11975": {
+    "name": "p-type Si:B, 6\", 625 ±15 um",
+    "price": "$44.60",
+    "qty": "90",
+    "diam": "6\"",
+    "material": "p-type Si:B",
+    "resistivity": "10-20"
+   },
+   "13692": {
+    "name": "p-type Si:B, 6\", 300 um",
+    "price": "$58.00",
+    "qty": "25",
+    "diam": "6\"",
+    "material": "p-type Si:B",
+    "resistivity": "10-20"
+   },
+   "11219": {
+    "name": "p-type Si:B, 6\", 381 um",
+    "price": "$39.60",
+    "qty": "25",
+    "diam": "6\"",
+    "material": "p-type Si:B",
+    "resistivity": "10-20 {11.5-17.0}"
+   },
+   "12765": {
+    "name": "p-type Si:B, 6\", 675 um",
+    "price": "$28.00",
+    "qty": "75",
+    "diam": "6\"",
+    "material": "p-type Si:B",
+    "resistivity": "10-20"
+   },
+   "12616": {
+    "name": "p-type Si:B, 6\", 675 um",
+    "price": "$35.60",
+    "qty": "200",
+    "diam": "6\"",
+    "material": "p-type Si:B",
+    "resistivity": "5-10"
+   },
+   "12213": {
+    "name": "p-type Si:B, 6\", 675 um",
+    "price": "$27.20",
+    "qty": "50",
+    "diam": "6\"",
+    "material": "p-type Si:B",
+    "resistivity": "5-10 {7.23-8.85}"
+   },
+   "13499": {
+    "name": "p-type Si:B, 6\", 675 um",
+    "price": "$29.80",
+    "qty": "75",
+    "diam": "6\"",
+    "material": "p-type Si:B",
+    "resistivity": "5-10"
+   },
+   "12012": {
+    "name": "p-type Si:B, 6\", 1,000 um",
+    "price": "$28.80",
+    "qty": "25",
+    "diam": "6\"",
+    "material": "p-type Si:B",
+    "resistivity": "5-10"
+   },
+   "13172": {
+    "name": "p-type Si:B, 6\", 1,000 um",
+    "price": "$29.80",
+    "qty": "75",
+    "diam": "6\"",
+    "material": "p-type Si:B",
+    "resistivity": "5-10"
+   },
+   "12810": {
+    "name": "p-type Si:B, 6\", 300 um",
+    "price": "$58.00",
+    "qty": "10",
+    "diam": "6\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-100 {8-13}"
+   },
+   "11390": {
+    "name": "p-type Si:B, 6\", 400 um",
+    "price": "$45.60",
+    "qty": "75",
+    "diam": "6\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-15"
+   },
+   "12994": {
+    "name": "p-type Si:B, 159mm, 625 ±50 um",
+    "price": "$520.00",
+    "qty": "15",
+    "diam": "159mm",
+    "material": "p-type Si:B",
+    "resistivity": "1-100"
+   },
+   "8213": {
+    "name": "p-type Si:B, 6\", 625 ±15 um",
+    "price": "$36.00",
+    "qty": "13",
+    "diam": "6\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-100"
+   },
+   "13439": {
+    "name": "p-type Si:B, 6\", 729 um",
+    "price": "$78.00",
+    "qty": "25",
+    "diam": "6\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-30"
+   },
+   "12655": {
+    "name": "p-type Si:B, 6\", 1,000 um",
+    "price": "$56.00",
+    "qty": "75",
+    "diam": "6\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-10"
+   },
+   "13317": {
+    "name": "p-type Si:B, 6\", 3,000 ±50 um",
+    "price": "$120.00",
+    "qty": "35",
+    "diam": "6\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-100"
+   },
+   "13587": {
+    "name": "p-type Si:B, 6\", 10,000 ±100 um",
+    "price": "$309.20",
+    "qty": "5",
+    "diam": "6\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-100"
+   },
+   "11012": {
+    "name": "p-type Si:B, 156x156, 200 um",
+    "price": "$8.00",
+    "qty": "200",
+    "diam": "156x156",
+    "material": "p-type Si:B",
+    "resistivity": "0.5-3.0"
+   },
+   "13675": {
+    "name": "p-type Si:B, 6\", 500 um",
+    "price": "$37.20",
+    "qty": "25",
+    "diam": "6\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.010-0.025"
+   },
+   "13438": {
+    "name": "p-type Si:B, 6\", 675 um",
+    "price": "$44.00",
+    "qty": "190",
+    "diam": "6\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005"
+   },
+   "11637": {
+    "name": "p-type Si:B, 6\", 675 um",
+    "price": "$26.80",
+    "qty": "25",
+    "diam": "6\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005"
+   },
+   "13321": {
+    "name": "p-type Si:B, 6\", 675 um",
+    "price": "$28.80",
+    "qty": "200",
+    "diam": "6\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005"
+   },
+   "11856": {
+    "name": "n-type Si:P, 6\", 3,093 ±50 um",
+    "price": "$346.00",
+    "qty": "10",
+    "diam": "6\"",
+    "material": "n-type Si:P",
+    "resistivity": "25-30"
+   },
+   "13113": {
+    "name": "n-type Si:P, 6\", 500 ±50 um",
+    "price": "$48.00",
+    "qty": "25",
+    "diam": "6\"",
+    "material": "n-type Si:P",
+    "resistivity": ">10"
+   },
+   "13743": {
+    "name": "n-type Si:P, 6\", 305 ±2 um",
+    "price": "$114.00",
+    "qty": "25",
+    "diam": "6\"",
+    "material": "n-type Si:P",
+    "resistivity": "6-12"
+   },
+   "13355": {
+    "name": "n-type Si:P, 6\", 250 um",
+    "price": "$540.00",
+    "qty": "2",
+    "diam": "6\"",
+    "material": "n-type Si:P",
+    "resistivity": "5-100"
+   },
+   "5814": {
+    "name": "n-type Si:P, 6\", 925 ±15 um",
+    "price": "$12.00",
+    "qty": "150",
+    "diam": "6\"",
+    "material": "n-type Si:P",
+    "resistivity": "5-35 {12.5-29.7}"
+   },
+   "11992": {
+    "name": "n-type Si:P, 6\", 6,350 um",
+    "price": "$480.00",
+    "qty": "5",
+    "diam": "6\"",
+    "material": "n-type Si:P",
+    "resistivity": "5-10"
+   },
+   "10348": {
+    "name": "n-type Si:P, 6\", 675 um",
+    "price": "$34.80",
+    "qty": "125",
+    "diam": "6\"",
+    "material": "n-type Si:P",
+    "resistivity": "3-9 {6.9-8.5}"
+   },
+   "10405": {
+    "name": "n-type Si:P, 156x156, 150 ±10 um",
+    "price": "$5.00",
+    "qty": "150",
+    "diam": "156x156",
+    "material": "n-type Si:P",
+    "resistivity": "1-7"
+   },
+   "13638": {
+    "name": "n-type Si:P, 6\", 350 ±10 um",
+    "price": "$54.00",
+    "qty": "10",
+    "diam": "6\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-5"
+   },
+   "12636": {
+    "name": "n-type Si:P, 6\", 525 um",
+    "price": "$27.60",
+    "qty": "175",
+    "diam": "6\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-3"
+   },
+   "11824": {
+    "name": "n-type Si:P, 6\", 535 ±15 um",
+    "price": "$27.60",
+    "qty": "25",
+    "diam": "6\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-3"
+   },
+   "12362": {
+    "name": "n-type Si:P, 6\", 2,950 ±50 um",
+    "price": "$98.00",
+    "qty": "2",
+    "diam": "6\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-100"
+   },
+   "11036": {
+    "name": "n-type Si:Sb, 6\", 625 um",
+    "price": "$28.80",
+    "qty": "25",
+    "diam": "6\"",
+    "material": "n-type Si:Sb",
+    "resistivity": "0.01-0.02 {0.016-0.018}"
+   },
+   "12991": {
+    "name": "n-type Si:As, 6\", 625 ±15 um",
+    "price": "$22.80",
+    "qty": "200",
+    "diam": "6\"",
+    "material": "n-type Si:As",
+    "resistivity": "0.001-0.005"
+   },
+   "11176": {
+    "name": "n-type Si:As, 6\", 675 um",
+    "price": "$26.40",
+    "qty": "22",
+    "diam": "6\"",
+    "material": "n-type Si:As",
+    "resistivity": "0.001-0.005"
+   },
+   "13350": {
+    "name": "n-type Si:As, 6\", 675 um",
+    "price": "$29.60",
+    "qty": "45",
+    "diam": "6\"",
+    "material": "n-type Si:As",
+    "resistivity": "0.001-0.005"
+   },
+   "10562": {
+    "name": "n-type Si:As, 6\", 380 um",
+    "price": "$29.80",
+    "qty": "24",
+    "diam": "6\"",
+    "material": "n-type Si:As",
+    "resistivity": "<0.005"
+   },
+   "13135": {
+    "name": "n-type Si:P, 6\", 600 ±15 um",
+    "price": "$48.00",
+    "qty": "75",
+    "diam": "6\"",
+    "material": "n-type Si:P",
+    "resistivity": "<0.005"
+   },
+   "10787": {
+    "name": "n-type Si:P, 6\", 267 ±10 um",
+    "price": "$21.60",
+    "qty": "49",
+    "diam": "6\"",
+    "material": "n-type Si:P",
+    "resistivity": "0.171-0.190"
+   },
+   "10926": {
+    "name": "n-type Si:Sb, 6\", 315 ±15 um",
+    "price": "$34.00",
+    "qty": "60",
+    "diam": "6\"",
+    "material": "n-type Si:Sb",
+    "resistivity": "0.005-0.020 {0.010-0.020}"
+   },
+   "13757": {
+    "name": "Si, 6\", 500 um",
+    "price": "$62.00",
+    "qty": "50",
+    "diam": "6\"",
+    "material": "Si",
+    "resistivity": "20-100"
+   },
+   "13405": {
+    "name": "n-type Si:P, 6\", 500 um",
+    "price": "$138.00",
+    "qty": "50",
+    "diam": "6\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 20-70"
+   },
+   "13486": {
+    "name": "n-type Si:P, 6\", 500 um",
+    "price": "$160.00",
+    "qty": "50",
+    "diam": "6\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 50-70"
+   },
+   "8166": {
+    "name": "n-type Si:P, 6\", 500 um",
+    "price": "$79.60",
+    "qty": "25",
+    "diam": "6\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 50-70"
+   },
+   "12497": {
+    "name": "n-type Si:P, 6\", 675 um",
+    "price": "$148.20",
+    "qty": "15",
+    "diam": "6\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 20-70"
+   },
+   "13400": {
+    "name": "n-type Si:P, 6\", 1,000 um",
+    "price": "$230.00",
+    "qty": "10",
+    "diam": "6\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 20-70"
+   },
+   "13391": {
+    "name": "n-type Si:P, 6\", 1,050 um",
+    "price": "$299.20",
+    "qty": "5",
+    "diam": "6\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 20-70"
+   },
+   "12105": {
+    "name": "n-type Si:P, 6\", 975 um",
+    "price": "$198.00",
+    "qty": "5",
+    "diam": "6\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ >3,000"
+   },
+   "10229": {
+    "name": "p-type Si:B, 6\", 625 um",
+    "price": "$44.80",
+    "qty": "50",
+    "diam": "6\"",
+    "material": "p-type Si:B",
+    "resistivity": "10-20"
+   },
+   "13425": {
+    "name": "p-type Si:B, 6\", 2,000 um",
+    "price": "$120.00",
+    "qty": "10",
+    "diam": "6\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-100"
+   },
+   "10244": {
+    "name": "n-type Si:P, 6\", 3,000 um",
+    "price": "$134.80",
+    "qty": "20",
+    "diam": "6\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-10"
+   },
+   "5729": {
+    "name": "p-type Si:B, 5\", 889 ±13 um",
+    "price": "$19.80",
+    "qty": "275",
+    "diam": "5\"",
+    "material": "p-type Si:B",
+    "resistivity": "FZ >1,000"
+   },
+   "5744": {
+    "name": "p-type Si:B, 5\", 920 ±10 um",
+    "price": "$28.00",
+    "qty": "500",
+    "diam": "5\"",
+    "material": "p-type Si:B",
+    "resistivity": "FZ >1,000"
+   },
+   "7472": {
+    "name": "p-type Si:B, 5\", 240 ±10 um",
+    "price": "$37.60",
+    "qty": "24",
+    "diam": "5\"",
+    "material": "p-type Si:B",
+    "resistivity": "FZ 240-280"
+   },
+   "11023": {
+    "name": "n-type Si:P, 5\", 275 um",
+    "price": "$48.00",
+    "qty": "9",
+    "diam": "5\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 7,000-20,000"
+   },
+   "12017": {
+    "name": "p-type Si:B, 5\", 525 um",
+    "price": "$87.20",
+    "qty": "25",
+    "diam": "5\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-10 {3.5-8.0}"
+   },
+   "13384": {
+    "name": "p-type Si:B, 125x125, 200 um",
+    "price": "$10.40",
+    "qty": "100",
+    "diam": "125x125",
+    "material": "p-type Si:B",
+    "resistivity": "0.5-3.0"
+   },
+   "9228": {
+    "name": "p-type Si:B, 5\", 525 um",
+    "price": "$20.00",
+    "qty": "14",
+    "diam": "5\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.002-0.004 {0.0031-0.0035}"
+   },
+   "7865": {
+    "name": "n-type Si:Sb, 5\", 525 um",
+    "price": "$9.80",
+    "qty": "75",
+    "diam": "5\"",
+    "material": "n-type Si:Sb",
+    "resistivity": "0.008-0.020"
+   },
+   "7188": {
+    "name": "n-type Si:As, 5\", 525 um",
+    "price": "$6.00",
+    "qty": "305",
+    "diam": "5\"",
+    "material": "n-type Si:As",
+    "resistivity": "0.001-0.005"
+   },
+   "7773": {
+    "name": "p-type Si:B, 5\", 610 um",
+    "price": "$39.60",
+    "qty": "10",
+    "diam": "5\"",
+    "material": "p-type Si:B",
+    "resistivity": "16-24"
+   },
+   "13613": {
+    "name": "p-type Si:B, 4\", 525 ±5 um",
+    "price": "$180.00",
+    "qty": "25",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "FZ >15,000"
+   },
+   "11073": {
+    "name": "p-type Si:B, 4\", 525 um",
+    "price": "$69.80",
+    "qty": "24",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "FZ >10,000"
+   },
+   "13288": {
+    "name": "p-type Si:B, 4\", 285 ±5 um",
+    "price": "$86.00",
+    "qty": "50",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "FZ 1-5"
+   },
+   "12149": {
+    "name": "p-type Si:B, 4\", 150 um",
+    "price": "$98.00",
+    "qty": "17",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "FZ 0.25-0.75"
+   },
+   "12148": {
+    "name": "p-type Si:B, 4\", 200 ±15 um",
+    "price": "$75.00",
+    "qty": "200",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "FZ 0.25-0.75"
+   },
+   "13429": {
+    "name": "p-type Si:B, 4\", 500 um",
+    "price": "$330.00",
+    "qty": "1",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "FZ 20-60"
+   },
+   "12648": {
+    "name": "n-type Si:P, 4\", 200 ±10 um",
+    "price": "$280.00",
+    "qty": "29",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ >5,000"
+   },
+   "12489": {
+    "name": "n-type Si:P, 4\", 500 um",
+    "price": "$44.80",
+    "qty": "125",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 5,000-20,000"
+   },
+   "12450": {
+    "name": "n-type Si:P, 4\", 380 um",
+    "price": "$78.00",
+    "qty": "70",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 3,500-5,500"
+   },
+   "2454": {
+    "name": "n-type Si:P, 4\", 400 um",
+    "price": "$68.80",
+    "qty": "6",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 2,000-6,500"
+   },
+   "11823": {
+    "name": "n-type Si:P, 4\", 300 um",
+    "price": "$68.00",
+    "qty": "69",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ >100"
+   },
+   "13136": {
+    "name": "n-type Si:P, 4\", 525 um",
+    "price": "$156.00",
+    "qty": "3",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 10-12"
+   },
+   "5618": {
+    "name": "n-type Si:P, 4\", 737 ±12 um",
+    "price": "$33.60",
+    "qty": "200",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 8.8-11.2"
+   },
+   "12535": {
+    "name": "n-type Si:P, 4\", 280 um",
+    "price": "$76.00",
+    "qty": "100",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 1-5 {3.06-3.12}"
+   },
+   "8240": {
+    "name": "n-type Si:P, 4\", 280 um",
+    "price": "$48.00",
+    "qty": "41",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 1-10"
+   },
+   "13679": {
+    "name": "n-type Si:P, 4\", 400 um",
+    "price": "$198.00",
+    "qty": "1",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 1-10"
+   },
+   "1679": {
+    "name": "n-type Si:P, 4\", 630 um",
+    "price": "$78.00",
+    "qty": "7",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ >7,000"
+   },
+   "10897": {
+    "name": "n-type Si:P, 100.6 ±0.1 mm, 10,225 ±25 μm um",
+    "price": "$300.00",
+    "qty": "3",
+    "diam": "100.6 ±0.1 mm",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 429-454"
+   },
+   "13437": {
+    "name": "n-type Si:P, 4\", 500 um",
+    "price": "$320.00",
+    "qty": "2",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 18-20"
+   },
+   "2932": {
+    "name": "n-type Si:P, 4\", 500 ±13 um",
+    "price": "$19.80",
+    "qty": "19",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 6.03-7.37"
+   },
+   "5739": {
+    "name": "n-type Si:P, 4\", 765 um",
+    "price": "$76.00",
+    "qty": "5",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ ~100"
+   },
+   "12070": {
+    "name": "Intrinsic Si:-, 4\", 500 um",
+    "price": "$140.00",
+    "qty": "25",
+    "diam": "4\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000 {24,480-189,900}"
+   },
+   "12662": {
+    "name": "Intrinsic Si:-, 4\", 250 um",
+    "price": "$160.00",
+    "qty": "44",
+    "diam": "4\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "12205": {
+    "name": "Intrinsic Si:-, 4\", 500 ±10 um",
+    "price": "$138.00",
+    "qty": "3",
+    "diam": "4\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "13120": {
+    "name": "Intrinsic Si:-, 4\", 500 um",
+    "price": "$180.00",
+    "qty": "50",
+    "diam": "4\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "13456": {
+    "name": "Intrinsic Si:-, 4\", 500 um",
+    "price": "$128.00",
+    "qty": "542",
+    "diam": "4\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "11802": {
+    "name": "Intrinsic Si:-, 4\", 525 um",
+    "price": "$188.00",
+    "qty": "4",
+    "diam": "4\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000 {35,000-200,000}"
+   },
+   "12329": {
+    "name": "Intrinsic Si:-, 4\", 525 um",
+    "price": "$98.00",
+    "qty": "270",
+    "diam": "4\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "13241": {
+    "name": "Intrinsic Si:-, 4\", 525 um",
+    "price": "$108.00",
+    "qty": "443",
+    "diam": "4\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "13269": {
+    "name": "Intrinsic Si:-, 4\", 525 um",
+    "price": "$98.00",
+    "qty": "20",
+    "diam": "4\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "7362": {
+    "name": "Intrinsic Si:-, 4\", 525 um",
+    "price": "$180.00",
+    "qty": "1",
+    "diam": "4\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "13569": {
+    "name": "Intrinsic Si:-, 4\", 1,500 um",
+    "price": "$320.00",
+    "qty": "2",
+    "diam": "4\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "13181": {
+    "name": "Intrinsic Si:-, 4\", 200 ±15 um",
+    "price": "$200.00",
+    "qty": "25",
+    "diam": "4\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >10,000"
+   },
+   "12374": {
+    "name": "Intrinsic Si:-, 4\", 525 um",
+    "price": "$108.00",
+    "qty": "5",
+    "diam": "4\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ 5,000-10,000"
+   },
+   "12911": {
+    "name": "Intrinsic Si:-, 4\", 525 um",
+    "price": "$88.00",
+    "qty": "25",
+    "diam": "4\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ 5,000-10,000"
+   },
+   "13277": {
+    "name": "Intrinsic Si:-, 4\", 525 um",
+    "price": "$88.00",
+    "qty": "38",
+    "diam": "4\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ 5,000-10,000"
+   },
+   "13345": {
+    "name": "Intrinsic Si:-, 4\", 500 um",
+    "price": "$98.00",
+    "qty": "7",
+    "diam": "4\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ 20,000-30,000"
+   },
+   "12296": {
+    "name": "Intrinsic Si:-, 4\", 500 um",
+    "price": "$74.80",
+    "qty": "20",
+    "diam": "4\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "13363": {
+    "name": "Intrinsic Si:-, 4\", 500 um",
+    "price": "$65.80",
+    "qty": "175",
+    "diam": "4\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "13541": {
+    "name": "Intrinsic Si:-, 4\", 500 um",
+    "price": "$98.00",
+    "qty": "96",
+    "diam": "4\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "12465": {
+    "name": "Intrinsic Si:-, 4\", 525 um",
+    "price": "$88.00",
+    "qty": "25",
+    "diam": "4\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "10242": {
+    "name": "Intrinsic Si:-, 4\", 525 ±10 um",
+    "price": "$78.00",
+    "qty": "15",
+    "diam": "4\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ 15,000-20,000"
+   },
+   "10185": {
+    "name": "Intrinsic Si:-, 4\", 500 ±10 um",
+    "price": "$68.00",
+    "qty": "65",
+    "diam": "4\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >10,000 {19,410-32,973}"
+   },
+   "10497": {
+    "name": "Intrinsic Si:-, 4\", 525 um",
+    "price": "$54.80",
+    "qty": "115",
+    "diam": "4\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >10,000"
+   },
+   "13076": {
+    "name": "Intrinsic Si:-, 4\", 525 um",
+    "price": "$72.80",
+    "qty": "45",
+    "diam": "4\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >10,000"
+   },
+   "13724": {
+    "name": "Intrinsic Si:-, 4\", 500 um",
+    "price": "$421.80",
+    "qty": "5",
+    "diam": "4\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "13634": {
+    "name": "Intrinsic Si:-, 4\", 525 ±10 um",
+    "price": "$118.00",
+    "qty": "10",
+    "diam": "4\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >10,000"
+   },
+   "13760": {
+    "name": "p-type Si:B, 4\", 500 um",
+    "price": "$22.80",
+    "qty": "200",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "5-10"
+   },
+   "12011": {
+    "name": "p-type Si:B, 4\", 525 um",
+    "price": "$15.20",
+    "qty": "445",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "5-10"
+   },
+   "10811": {
+    "name": "p-type Si:B, 4\", 525 um",
+    "price": "$36.60",
+    "qty": "50",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005"
+   },
+   "13320": {
+    "name": "undoped, p-type, 4\", 525 um",
+    "price": "$19.80",
+    "qty": "150",
+    "diam": "4\"",
+    "material": "undoped, p-type",
+    "resistivity": ">100"
+   },
+   "13548": {
+    "name": "p-type Si:B, 4\", 325 um",
+    "price": "$20.40",
+    "qty": "75",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "10-20"
+   },
+   "13756": {
+    "name": "p-type Si:B, 4\", 380 um",
+    "price": "$48.80",
+    "qty": "75",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "10-20"
+   },
+   "13257": {
+    "name": "p-type Si:B, 4\", 500 um",
+    "price": "$18.80",
+    "qty": "375",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "10-20"
+   },
+   "13167": {
+    "name": "p-type Si:B, 4\", 525 um",
+    "price": "$69.80",
+    "qty": "25",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "10-20"
+   },
+   "13409": {
+    "name": "p-type Si:B, 4\", 525 ±10 um",
+    "price": "$15.80",
+    "qty": "875",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "10-13"
+   },
+   "4959": {
+    "name": "p-type Si:B, 4\", 525 um",
+    "price": "$36.00",
+    "qty": "7",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "10-20"
+   },
+   "13565": {
+    "name": "p-type Si:B, 4\", 1,000 um",
+    "price": "$18.80",
+    "qty": "200",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "10-20"
+   },
+   "13187": {
+    "name": "p-type Si:B, 4\", 2,000 um",
+    "price": "$126.40",
+    "qty": "25",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "10-100"
+   },
+   "12159": {
+    "name": "p-type Si:B, 4\", 200 um",
+    "price": "$39.60",
+    "qty": "174",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "5-10 {8.7-9.9}"
+   },
+   "12151": {
+    "name": "p-type Si:B, 4\", 300 um",
+    "price": "$18.60",
+    "qty": "25",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "5-10"
+   },
+   "13162": {
+    "name": "p-type Si:B, 4\", 300 um",
+    "price": "$18.60",
+    "qty": "300",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "5-10"
+   },
+   "7305": {
+    "name": "p-type Si:B, 4\", 300 um",
+    "price": "$88.80",
+    "qty": "1",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "5-10"
+   },
+   "5727": {
+    "name": "p-type Si:B, 4\", 380 um",
+    "price": "$45.00",
+    "qty": "2",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "5-10"
+   },
+   "13213": {
+    "name": "p-type Si:B, 4\", 525 um",
+    "price": "$14.80",
+    "qty": "50",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "5-10"
+   },
+   "13620": {
+    "name": "p-type Si:B, 4\", 525 um",
+    "price": "$14.80",
+    "qty": "1000",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "5-10"
+   },
+   "13532": {
+    "name": "p-type Si:B, 4\", 1,000 um",
+    "price": "$16.80",
+    "qty": "1025",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "5-10"
+   },
+   "11717": {
+    "name": "p-type Si:B, 4\", 2,150 um",
+    "price": "$36.80",
+    "qty": "48",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "5-10 {5.9-9.1}"
+   },
+   "11402": {
+    "name": "p-type Si:B, 4\", 3,100 um",
+    "price": "$49.80",
+    "qty": "200",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "5-10"
+   },
+   "10436": {
+    "name": "p-type Si:B, 4\", 25,000 ±50 um",
+    "price": "$400.00",
+    "qty": "1",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "4-10"
+   },
+   "10553": {
+    "name": "p-type Si:B, 4\", 300 ±15 um",
+    "price": "$25.80",
+    "qty": "40",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "1.5-2.5"
+   },
+   "11689": {
+    "name": "p-type Si:B, 4\", 200 um",
+    "price": "$49.60",
+    "qty": "40",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-20 {1.2-4.2}"
+   },
+   "12842": {
+    "name": "p-type Si:B, 4\", 380 um",
+    "price": "$10.80",
+    "qty": "125",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-20"
+   },
+   "13239": {
+    "name": "p-type Si:B, 4\", 380 um",
+    "price": "$11.20",
+    "qty": "800",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-20"
+   },
+   "5440": {
+    "name": "p-type Si:B, 4\", 500 um",
+    "price": "$18.00",
+    "qty": "24",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-50"
+   },
+   "12263": {
+    "name": "p-type Si:B, 4\", 525 um",
+    "price": "$14.80",
+    "qty": "219",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-3"
+   },
+   "13075": {
+    "name": "p-type Si:B, 4\", 525 um",
+    "price": "$19.80",
+    "qty": "75",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-10"
+   },
+   "13618": {
+    "name": "p-type Si:B, 4\", 525 um",
+    "price": "$28.80",
+    "qty": "125",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-20"
+   },
+   "13240": {
+    "name": "p-type Si:B, 4\", 525 um",
+    "price": "$14.80",
+    "qty": "50",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-5"
+   },
+   "7221": {
+    "name": "p-type Si:B, 4\", 560 ±10 um",
+    "price": "$8.00",
+    "qty": "50",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-10"
+   },
+   "10864": {
+    "name": "p-type Si:B, 4\", 765 um",
+    "price": "$10.40",
+    "qty": "115",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-100 {5-20}"
+   },
+   "12579": {
+    "name": "p-type Si:B, 4\", 1,000 um",
+    "price": "$34.80",
+    "qty": "40",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-10 {2-6}"
+   },
+   "13718": {
+    "name": "p-type Si:B, 4\", 1,000 um",
+    "price": "$120.00",
+    "qty": "25",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-10"
+   },
+   "13546": {
+    "name": "p-type Si:B, 4\", 1,500 um",
+    "price": "$82.80",
+    "qty": "44",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "FZ 1-10"
+   },
+   "12708": {
+    "name": "p-type Si:B, 4\", 2,500 um",
+    "price": "$70.00",
+    "qty": "4",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-20 {1-5}"
+   },
+   "11814": {
+    "name": "p-type Si:B, 4\", 3,000 um",
+    "price": "$88.00",
+    "qty": "65",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-30"
+   },
+   "13622": {
+    "name": "p-type Si:B, 4\", 3,000 um",
+    "price": "$98.00",
+    "qty": "2",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-30"
+   },
+   "5737": {
+    "name": "p-type Si:B, 4\", 890 ±15 um",
+    "price": "$46.80",
+    "qty": "4",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.5-10.0"
+   },
+   "12055": {
+    "name": "p-type Si:B, 4\", 300 um",
+    "price": "$28.00",
+    "qty": "199",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.1-1.5 {0.52-0.63}"
+   },
+   "7954": {
+    "name": "p-type Si:B, 4\", 445 ±15 um",
+    "price": "$122.00",
+    "qty": "3",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.1-0.2"
+   },
+   "13236": {
+    "name": "p-type Si:B, 4\", 525 um",
+    "price": "$14.80",
+    "qty": "150",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.1-0.2"
+   },
+   "8295": {
+    "name": "p-type Si:B, 4\", 500 um",
+    "price": "$13.80",
+    "qty": "75",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.025-0.035"
+   },
+   "13573": {
+    "name": "p-type Si:B, 4\", 229 um",
+    "price": "$34.80",
+    "qty": "46",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.01-0.02"
+   },
+   "5833": {
+    "name": "p-type Si:B, 4\", 300 um",
+    "price": "$6.40",
+    "qty": "350",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.01-0.02 {0.011-0.018}"
+   },
+   "12335": {
+    "name": "p-type Si:B, 4\", 500 um",
+    "price": "$16.60",
+    "qty": "125",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.01-0.02"
+   },
+   "11028": {
+    "name": "p-type Si:B, 4\", 525 um",
+    "price": "$14.80",
+    "qty": "15",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.005-0.025"
+   },
+   "6919": {
+    "name": "p-type Si:B, 4\", 300 um",
+    "price": "$78.00",
+    "qty": "3",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.010"
+   },
+   "13013": {
+    "name": "p-type Si:B, 4\", 525 um",
+    "price": "$21.60",
+    "qty": "200",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005"
+   },
+   "11493": {
+    "name": "p-type Si:B, 4\", 525 um",
+    "price": "$19.60",
+    "qty": "17",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.002"
+   },
+   "11959": {
+    "name": "p-type Si:B, 4\", 525 um",
+    "price": "$21.60",
+    "qty": "16",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005"
+   },
+   "12491": {
+    "name": "p-type Si:B, 4\", 525 um",
+    "price": "$51.20",
+    "qty": "25",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005"
+   },
+   "12673": {
+    "name": "p-type Si:B, 4\", 525 um",
+    "price": "$12.80",
+    "qty": "269",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005"
+   },
+   "5420": {
+    "name": "p-type Si:B, 4\", 800 um",
+    "price": "$9.80",
+    "qty": "50",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005"
+   },
+   "12921": {
+    "name": "p-type Si:B, 4\", 1,000 um",
+    "price": "$42.00",
+    "qty": "69",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005"
+   },
+   "13209": {
+    "name": "p-type Si:B, 4\", 2,000 um",
+    "price": "$68.80",
+    "qty": "66",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005"
+   },
+   "10717": {
+    "name": "p-type Si:B, 4\", 625 um",
+    "price": "$88.00",
+    "qty": "70",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.0007-0.0013"
+   },
+   "12678": {
+    "name": "p-type Si:B, 4\", 525 um",
+    "price": "$15.60",
+    "qty": "25",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005"
+   },
+   "12849": {
+    "name": "p-type Si:B, 4\", 525 um",
+    "price": "$15.60",
+    "qty": "70",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005"
+   },
+   "10238": {
+    "name": "n-type Si:P, 4\", 525 um",
+    "price": "$21.80",
+    "qty": "125",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "3-10"
+   },
+   "11749": {
+    "name": "n-type Si:P, 4\", 525 um",
+    "price": "$16.00",
+    "qty": "300",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "3-9"
+   },
+   "12295": {
+    "name": "n-type Si:As, 4\", 500 um",
+    "price": "$46.80",
+    "qty": "240",
+    "diam": "4\"",
+    "material": "n-type Si:As",
+    "resistivity": "0.001-0.005 {0.0035-0.0040}"
+   },
+   "11582": {
+    "name": "n-type Si:P, 4\", 400 um",
+    "price": "$29.60",
+    "qty": "10",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "32-70"
+   },
+   "12905": {
+    "name": "n-type Si:P, 4\", 350 um",
+    "price": "$18.00",
+    "qty": "10",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "5-30 {10-20}"
+   },
+   "12926": {
+    "name": "n-type Si:P, 4\", 870 ±10 um",
+    "price": "$25.80",
+    "qty": "100",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "5-10 {6-8}"
+   },
+   "13132": {
+    "name": "n-type Si:P, 4\", 1,000 um",
+    "price": "$16.80",
+    "qty": "25",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "5-10"
+   },
+   "13476": {
+    "name": "n-type Si:P, 4\", 525 um",
+    "price": "$14.40",
+    "qty": "325",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "3-9"
+   },
+   "11682": {
+    "name": "n-type Si:P, 4\", 1,000 um",
+    "price": "$17.80",
+    "qty": "24",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "3-9"
+   },
+   "11551": {
+    "name": "n-type Si:P, 4\", 280 um",
+    "price": "$32.00",
+    "qty": "50",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-5 {2.4-4.7}"
+   },
+   "13641": {
+    "name": "n-type Si:P, 4\", 280 um",
+    "price": "$27.00",
+    "qty": "400",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-5"
+   },
+   "11467": {
+    "name": "n-type Si:P, 4\", 400 ±10 um",
+    "price": "$25.80",
+    "qty": "9",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-10 {2.5-8.8}"
+   },
+   "13184": {
+    "name": "n-type Si:P, 4\", 400 ±10 um",
+    "price": "$14.00",
+    "qty": "400",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-4"
+   },
+   "6497": {
+    "name": "n-type Si:P, 4\", 500 um",
+    "price": "$78.00",
+    "qty": "10",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-100"
+   },
+   "12972": {
+    "name": "n-type Si:P, 4\", 500 um",
+    "price": "$20.80",
+    "qty": "25",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-20"
+   },
+   "10347": {
+    "name": "n-type Si:P, 4\", 525 um",
+    "price": "$16.00",
+    "qty": "20",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-5 {1.3-4.6}"
+   },
+   "12357": {
+    "name": "n-type Si:P, 4\", 525 um",
+    "price": "$16.80",
+    "qty": "375",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-5"
+   },
+   "13525": {
+    "name": "n-type Si:P, 4\", 615 um",
+    "price": "$38.80",
+    "qty": "50",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-15"
+   },
+   "13538": {
+    "name": "n-type Si:P, 4\", 1,000 um",
+    "price": "$16.80",
+    "qty": "195",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-20"
+   },
+   "11906": {
+    "name": "n-type Si:P, 4\", 500 um",
+    "price": "$69.20",
+    "qty": "12",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "0.5-0.6"
+   },
+   "11364": {
+    "name": "n-type Si:P, 4\", 525 um",
+    "price": "$15.00",
+    "qty": "50",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "0.5-4.5"
+   },
+   "11663": {
+    "name": "n-type Si:P, 4\", 525 um",
+    "price": "$18.00",
+    "qty": "100",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "0.3-0.5"
+   },
+   "11408": {
+    "name": "n-type Si:Sb, 4\", 325 ±15 um",
+    "price": "$28.00",
+    "qty": "463",
+    "diam": "4\"",
+    "material": "n-type Si:Sb",
+    "resistivity": "0.01-0.02 {0.011-0.019}"
+   },
+   "13291": {
+    "name": "n-type Si:Sb, 4\", 525 um",
+    "price": "$15.60",
+    "qty": "275",
+    "diam": "4\"",
+    "material": "n-type Si:Sb",
+    "resistivity": "0.01-0.02"
+   },
+   "12461": {
+    "name": "n-type Si:As, 4\", 525 um",
+    "price": "$19.80",
+    "qty": "188",
+    "diam": "4\"",
+    "material": "n-type Si:As",
+    "resistivity": "0.001-0.005"
+   },
+   "10148": {
+    "name": "n-type Si:As, 4\", 525 um",
+    "price": "$5.00",
+    "qty": "18",
+    "diam": "4\"",
+    "material": "n-type Si:As",
+    "resistivity": "0.001-0.005"
+   },
+   "11722": {
+    "name": "n-type Si:P, 4\", 525 um",
+    "price": "$16.80",
+    "qty": "100",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "0.001-0.003 {0.0012-0.0019}"
+   },
+   "12368": {
+    "name": "n-type Si:As, 4\", 525 um",
+    "price": "$14.80",
+    "qty": "950",
+    "diam": "4\"",
+    "material": "n-type Si:As",
+    "resistivity": "0.001-0.005"
+   },
+   "12666": {
+    "name": "n-type Si:As, 4\", 300 um",
+    "price": "$18.80",
+    "qty": "100",
+    "diam": "4\"",
+    "material": "n-type Si:As",
+    "resistivity": "<0.005 {0.002-0.004}"
+   },
+   "11226": {
+    "name": "n-type Si:P, 4\", 525 um",
+    "price": "$12.80",
+    "qty": "25",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-5"
+   },
+   "12308": {
+    "name": "n-type Si:P, 4\", 525 um",
+    "price": "$12.80",
+    "qty": "75",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-5"
+   },
+   "5637": {
+    "name": "n-type Si:P, 4\", 750 um",
+    "price": "$78.00",
+    "qty": "9",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-100 {10-13}"
+   },
+   "10517": {
+    "name": "n-type Si:P, 4\", 10,000 ±50 um",
+    "price": "$480.00",
+    "qty": "2",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-100"
+   },
+   "9544": {
+    "name": "n-type Si:Sb, 4\", 420 um",
+    "price": "$10.80",
+    "qty": "100",
+    "diam": "4\"",
+    "material": "n-type Si:Sb",
+    "resistivity": "0.008-0.018 {0.0138-0.0151}"
+   },
+   "5740": {
+    "name": "n-type Si:As, 4\", 300 um",
+    "price": "$9.20",
+    "qty": "50",
+    "diam": "4\"",
+    "material": "n-type Si:As",
+    "resistivity": "0.001-0.005"
+   },
+   "5741": {
+    "name": "n-type Si:As, 4\", 325 ±15 um",
+    "price": "$28.40",
+    "qty": "25",
+    "diam": "4\"",
+    "material": "n-type Si:As",
+    "resistivity": "0.001-0.005"
+   },
+   "11405": {
+    "name": "n-type Si:As, 4\", 525 um",
+    "price": "$30.00",
+    "qty": "25",
+    "diam": "4\"",
+    "material": "n-type Si:As",
+    "resistivity": "0.001-0.005"
+   },
+   "6432": {
+    "name": "n-type Si:As, 4\", 525 um",
+    "price": "$7.80",
+    "qty": "175",
+    "diam": "4\"",
+    "material": "n-type Si:As",
+    "resistivity": "0.001-0.005"
+   },
+   "12654": {
+    "name": "n-type Si:As, 4\", 600 ±15 um",
+    "price": "$24.80",
+    "qty": "25",
+    "diam": "4\"",
+    "material": "n-type Si:As",
+    "resistivity": "0.001-0.005"
+   },
+   "3556": {
+    "name": "n-type Si:As, 4\", 1,000 um",
+    "price": "$18.20",
+    "qty": "25",
+    "diam": "4\"",
+    "material": "n-type Si:As",
+    "resistivity": "0.001-0.005 {0.0031-0.0040}"
+   },
+   "10053": {
+    "name": "n-type Si:As, 4\", 1,100 um",
+    "price": "$21.00",
+    "qty": "25",
+    "diam": "4\"",
+    "material": "n-type Si:As",
+    "resistivity": "<0.005"
+   },
+   "5784": {
+    "name": "Si, 4\", 525 um",
+    "price": "$15.00",
+    "qty": "4",
+    "diam": "4\"",
+    "material": "Si",
+    "resistivity": "?"
+   },
+   "13650": {
+    "name": "p-type Si:B, 4\", 525 um",
+    "price": "$22.90",
+    "qty": "25",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "5-10"
+   },
+   "7925": {
+    "name": "p-type Si:B, 4\", 380 um",
+    "price": "$20.80",
+    "qty": "425",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-20"
+   },
+   "11811": {
+    "name": "p-type Si:B, 4\", 500 um",
+    "price": "$58.00",
+    "qty": "13",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-10"
+   },
+   "13356": {
+    "name": "p-type Si:B, 4\", 500 um",
+    "price": "$31.60",
+    "qty": "25",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005"
+   },
+   "10147": {
+    "name": "p-type Si:B, 4\", 450 um",
+    "price": "$175.00",
+    "qty": "13",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "2-8"
+   },
+   "13040": {
+    "name": "n-type Si:As, 4\", 525 um",
+    "price": "$31.60",
+    "qty": "50",
+    "diam": "4\"",
+    "material": "n-type Si:As",
+    "resistivity": "0.001-0.005"
+   },
+   "4201": {
+    "name": "p-type Si:B, 4\", 225 um",
+    "price": "$95.00",
+    "qty": "75",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "FZ >10,000"
+   },
+   "10249": {
+    "name": "p-type Si:B, 4\", 725 um",
+    "price": "$98.00",
+    "qty": "25",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "FZ >1,500"
+   },
+   "7818": {
+    "name": "n-type Si:P, 4\", 200 um",
+    "price": "$160.00",
+    "qty": "10",
+    "diam": "4\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 90-120"
+   },
+   "7682": {
+    "name": "p-type Si:B, 4\", 450 um",
+    "price": "$38.80",
+    "qty": "10",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-10"
+   },
+   "8029": {
+    "name": "p-type Si:B, 4\", 2,950 um",
+    "price": "$98.00",
+    "qty": "2",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-30"
+   },
+   "6966": {
+    "name": "p-type Si:B, 4\", 250 um",
+    "price": "$89.80",
+    "qty": "12",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.01-0.02"
+   },
+   "10262": {
+    "name": "p-type Si:B, 4\", 153 ±4 um",
+    "price": "$498.00",
+    "qty": "10",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "<10"
+   },
+   "8289": {
+    "name": "p-type Si:B, 4\", 3,000 um",
+    "price": "$74.80",
+    "qty": "20",
+    "diam": "4\"",
+    "material": "p-type Si:B",
+    "resistivity": "<0.005"
+   },
+   "4996": {
+    "name": "p-type Si:B, 3\", 325 um",
+    "price": "$22.60",
+    "qty": "25",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "FZ 100-200"
+   },
+   "5865": {
+    "name": "p-type Si:B, 3\", 380 um",
+    "price": "$48.00",
+    "qty": "25",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "FZ 7,000-10,000"
+   },
+   "4994": {
+    "name": "n-type Si:P, 3\", 380 um",
+    "price": "$62.80",
+    "qty": "20",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ >5,000"
+   },
+   "12797": {
+    "name": "n-type Si:P, 3\", 6,000 ±50 um",
+    "price": "$118.00",
+    "qty": "7",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ >5,000"
+   },
+   "10609": {
+    "name": "n-type Si:P, 3\", 400 um",
+    "price": "$67.60",
+    "qty": "24",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ >1,000"
+   },
+   "7059": {
+    "name": "n-type Si:P, 3\", 850 um",
+    "price": "$38.00",
+    "qty": "42",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 40-140"
+   },
+   "5753": {
+    "name": "n-type Si:P, 3\", 508 um",
+    "price": "$79.60",
+    "qty": "7",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ >50"
+   },
+   "5750": {
+    "name": "n-type Si:P, 3\", 508 um",
+    "price": "$69.60",
+    "qty": "43",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 25-75"
+   },
+   "5752": {
+    "name": "n-type Si:P, 3\", 508 um",
+    "price": "$79.60",
+    "qty": "7",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 25-75"
+   },
+   "5755": {
+    "name": "n-type Si:P, 3\", 508 um",
+    "price": "$69.60",
+    "qty": "25",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 25-75"
+   },
+   "5756": {
+    "name": "n-type Si:P, 3\", 508 um",
+    "price": "$72.60",
+    "qty": "23",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 25-75"
+   },
+   "5757": {
+    "name": "n-type Si:P, 3\", 508 um",
+    "price": "$69.80",
+    "qty": "25",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 25-75"
+   },
+   "5760": {
+    "name": "n-type Si:P, 3\", 1,016 um",
+    "price": "$49.80",
+    "qty": "16",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 25-75"
+   },
+   "5707": {
+    "name": "n-type Si:P, 3\", 370 um",
+    "price": "$48.00",
+    "qty": "4",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ >5,000"
+   },
+   "3273": {
+    "name": "n-type Si:P, 3\", 1,000 um",
+    "price": "$36.80",
+    "qty": "20",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ >5,000"
+   },
+   "3786": {
+    "name": "n-type Si:P, 3\", 380 um",
+    "price": "$36.80",
+    "qty": "24",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 3,000-5,000"
+   },
+   "2116": {
+    "name": "n-type Si:P, 3\", 415 ±15 um",
+    "price": "$18.00",
+    "qty": "42",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 2,000-5,000"
+   },
+   "10559": {
+    "name": "Intrinsic Si:-, 3\", 381 um",
+    "price": "$42.80",
+    "qty": "21",
+    "diam": "3\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >10,000"
+   },
+   "13427": {
+    "name": "Intrinsic Si:-, 3\", 300 um",
+    "price": "$59.80",
+    "qty": "50",
+    "diam": "3\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "11526": {
+    "name": "Intrinsic Si:-, 3\", 350 um",
+    "price": "$48.00",
+    "qty": "22",
+    "diam": "3\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "12030": {
+    "name": "Intrinsic Si:-, 3\", 381 um",
+    "price": "$58.00",
+    "qty": "175",
+    "diam": "3\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000 {20,630-90,500}"
+   },
+   "13418": {
+    "name": "Intrinsic Si:-, 3\", 500 um",
+    "price": "$120.00",
+    "qty": "3",
+    "diam": "3\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "11407": {
+    "name": "Intrinsic Si:-, 3\", 650 um",
+    "price": "$78.00",
+    "qty": "50",
+    "diam": "3\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "11387": {
+    "name": "Intrinsic Si:-, 3\", 350 um",
+    "price": "$39.80",
+    "qty": "175",
+    "diam": "3\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >10,000"
+   },
+   "10838": {
+    "name": "Intrinsic Si:-, 3\", 500 um",
+    "price": "$56.00",
+    "qty": "46",
+    "diam": "3\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >10,000"
+   },
+   "12091": {
+    "name": "Intrinsic Si:-, 3\", 350 um",
+    "price": "$44.60",
+    "qty": "119",
+    "diam": "3\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000 {20,180-360,380}"
+   },
+   "11463": {
+    "name": "Intrinsic Si:-, 3\", 380 um",
+    "price": "$48.60",
+    "qty": "10",
+    "diam": "3\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "12505": {
+    "name": "Intrinsic Si:-, 3\", 380 um",
+    "price": "$45.60",
+    "qty": "25",
+    "diam": "3\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000 {22,460-27,370}"
+   },
+   "13721": {
+    "name": "Intrinsic Si:-, 3\", 380 um",
+    "price": "$48.60",
+    "qty": "200",
+    "diam": "3\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "1988": {
+    "name": "p-type Si:B, 3\", 380 um",
+    "price": "$25.00",
+    "qty": "25",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": ">60"
+   },
+   "3780": {
+    "name": "p-type Si:B, 3\", 380 um",
+    "price": "$14.20",
+    "qty": "139",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "2-4"
+   },
+   "2714": {
+    "name": "p-type Si:B, 3\", 381 um",
+    "price": "$10.80",
+    "qty": "23",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.0448-0.0672"
+   },
+   "12156": {
+    "name": "p-type Si:B, 3\", 380 um",
+    "price": "$11.80",
+    "qty": "25",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "10-20"
+   },
+   "12298": {
+    "name": "p-type Si:B, 3\", 380 um",
+    "price": "$10.80",
+    "qty": "175",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "10-20"
+   },
+   "13655": {
+    "name": "p-type Si:B, 3\", 380 um",
+    "price": "$10.80",
+    "qty": "500",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "10-20"
+   },
+   "13030": {
+    "name": "p-type Si:B, 3\", 380 um",
+    "price": "$11.60",
+    "qty": "25",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "5-10"
+   },
+   "13567": {
+    "name": "p-type Si:B, 3\", 380 um",
+    "price": "$12.00",
+    "qty": "225",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "5-10"
+   },
+   "10801": {
+    "name": "p-type Si:B, 3\", 380 um",
+    "price": "$12.80",
+    "qty": "25",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-10"
+   },
+   "11728": {
+    "name": "p-type Si:B, 3\", 380 um",
+    "price": "$14.80",
+    "qty": "125",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-10"
+   },
+   "13630": {
+    "name": "p-type Si:B, 3\", 380 ±15 um",
+    "price": "$10.80",
+    "qty": "500",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-10"
+   },
+   "6826": {
+    "name": "p-type Si:B, 3\", 475 um",
+    "price": "$150.00",
+    "qty": "7",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-50"
+   },
+   "13426": {
+    "name": "p-type Si:B, 3\", 2,000 ±50 um",
+    "price": "$88.00",
+    "qty": "40",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-20"
+   },
+   "4394": {
+    "name": "p-type Si:B, 3\", 300 um",
+    "price": "$30.00",
+    "qty": "4",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.5-10.0"
+   },
+   "2248": {
+    "name": "p-type Si:B, 3\", 300 um",
+    "price": "$60.00",
+    "qty": "1",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.01-0.02"
+   },
+   "13335": {
+    "name": "p-type Si:B, 3\", 380 um",
+    "price": "$11.60",
+    "qty": "25",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.01-0.02"
+   },
+   "5907": {
+    "name": "p-type Si:B, 3\", 380 um",
+    "price": "$9.60",
+    "qty": "17",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.01-0.02"
+   },
+   "7140": {
+    "name": "p-type Si:B, 3\", 380 um",
+    "price": "$8.80",
+    "qty": "16",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.01-0.02"
+   },
+   "13733": {
+    "name": "p-type Si:B, 3\", 380 um",
+    "price": "$11.60",
+    "qty": "500",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.01-0.02"
+   },
+   "10151": {
+    "name": "p-type Si:B, 3\", 150 ±15 um",
+    "price": "$88.00",
+    "qty": "25",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.005-0.008"
+   },
+   "11957": {
+    "name": "p-type Si:B, 3\", 50 ±5 um",
+    "price": "$400.00",
+    "qty": "6",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.0012-0.0015"
+   },
+   "10688": {
+    "name": "p-type Si:B, 3\", 380 ±15 um",
+    "price": "$10.80",
+    "qty": "25",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005 {0.0030-0.0043}"
+   },
+   "13524": {
+    "name": "p-type Si:B, 3\", 380 um",
+    "price": "$9.80",
+    "qty": "175",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005"
+   },
+   "11804": {
+    "name": "p-type Si:B, 3\", 400 ±10 um",
+    "price": "$32.80",
+    "qty": "50",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005 {0.002-0.004}"
+   },
+   "3366": {
+    "name": "p-type Si:B, 3\", 380 um",
+    "price": "$98.00",
+    "qty": "10",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-10"
+   },
+   "2335": {
+    "name": "p-type Si:B, 3\", 400 um",
+    "price": "$5.00",
+    "qty": "24",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": ">20"
+   },
+   "13521": {
+    "name": "p-type Si:B, 3\", 380 um",
+    "price": "$11.80",
+    "qty": "200",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "8-12"
+   },
+   "6949": {
+    "name": "p-type Si:B, 3\", 2,300 um",
+    "price": "$66.60",
+    "qty": "8",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "4-7"
+   },
+   "11743": {
+    "name": "p-type Si:B, 3\", 300 um",
+    "price": "$20.40",
+    "qty": "242",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.3-0.4 {0.33-0.36}"
+   },
+   "13264": {
+    "name": "p-type Si:B, 3\", 485 ±15 um",
+    "price": "$18.40",
+    "qty": "40",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005"
+   },
+   "13510": {
+    "name": "n-type Si:P, 3\", 1,000 um",
+    "price": "$140.00",
+    "qty": "1",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-100"
+   },
+   "10917": {
+    "name": "n-type Si:P, 3\", 300 um",
+    "price": "$13.60",
+    "qty": "275",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "10-30"
+   },
+   "11270": {
+    "name": "n-type Si:P, 3\", 3,000 ±100 um",
+    "price": "$88.00",
+    "qty": "15",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "10-12"
+   },
+   "10131": {
+    "name": "n-type Si:P, 3\", 381 um",
+    "price": "$9.60",
+    "qty": "99",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "5-10"
+   },
+   "13164": {
+    "name": "n-type Si:P, 3\", 500 um",
+    "price": "$14.80",
+    "qty": "290",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "5-10"
+   },
+   "13453": {
+    "name": "n-type Si:P, 3\", 380 ±15 um",
+    "price": "$9.80",
+    "qty": "400",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-10"
+   },
+   "12215": {
+    "name": "n-type Si:P, 3\", 1,000 um",
+    "price": "$12.40",
+    "qty": "50",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-20"
+   },
+   "12978": {
+    "name": "n-type Si:P, 3\", 1,000 um",
+    "price": "$12.40",
+    "qty": "75",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-20"
+   },
+   "11204": {
+    "name": "n-type Si:Sb, 3\", 380 um",
+    "price": "$10.80",
+    "qty": "274",
+    "diam": "3\"",
+    "material": "n-type Si:Sb",
+    "resistivity": "0.008-0.020"
+   },
+   "4096": {
+    "name": "n-type Si:As, 3\", 380 um",
+    "price": "$10.60",
+    "qty": "316",
+    "diam": "3\"",
+    "material": "n-type Si:As",
+    "resistivity": "0.001-0.005"
+   },
+   "11249": {
+    "name": "n-type Si:P, 3\", 380 um",
+    "price": "$11.80",
+    "qty": "85",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "0.001-0.005 {0.0012-0.0033}"
+   },
+   "12170": {
+    "name": "n-type Si:As, 3\", 380 um",
+    "price": "$11.60",
+    "qty": "15",
+    "diam": "3\"",
+    "material": "n-type Si:As",
+    "resistivity": "0.001-0.005 {0.0022-0.0037}"
+   },
+   "12400": {
+    "name": "n-type Si:As, 3\", 380 um",
+    "price": "$11.60",
+    "qty": "23",
+    "diam": "3\"",
+    "material": "n-type Si:As",
+    "resistivity": "0.001-0.005"
+   },
+   "12900": {
+    "name": "n-type Si:As, 3\", 380 um",
+    "price": "$12.00",
+    "qty": "425",
+    "diam": "3\"",
+    "material": "n-type Si:As",
+    "resistivity": "0.001-0.005"
+   },
+   "1912": {
+    "name": "n-type Si:As, 3\", 550 um",
+    "price": "$28.80",
+    "qty": "23",
+    "diam": "3\"",
+    "material": "n-type Si:As",
+    "resistivity": "0.0030-0.0042"
+   },
+   "2707": {
+    "name": "n-type Si:P, 3\", 250 um",
+    "price": "$13.80",
+    "qty": "17",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "50-220 {61-95}"
+   },
+   "1263": {
+    "name": "n-type Si:P, 3\", 1,400 um",
+    "price": "$48.00",
+    "qty": "5",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "25-35"
+   },
+   "11046": {
+    "name": "n-type Si:P, 3\", 120 ±20 um",
+    "price": "$48.80",
+    "qty": "120",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "20-45"
+   },
+   "11439": {
+    "name": "n-type Si:P, 3\", 525 um",
+    "price": "$17.80",
+    "qty": "18",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "4.5-5.0"
+   },
+   "13174": {
+    "name": "n-type Si:P, 3\", 350 um",
+    "price": "$16.20",
+    "qty": "100",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-10"
+   },
+   "12526": {
+    "name": "n-type Si:P, 3\", 400 um",
+    "price": "$12.80",
+    "qty": "25",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-30"
+   },
+   "7513": {
+    "name": "n-type Si:Sb, 3\", 300 um",
+    "price": "$6.80",
+    "qty": "25",
+    "diam": "3\"",
+    "material": "n-type Si:Sb",
+    "resistivity": "0.011-0.016"
+   },
+   "12653": {
+    "name": "n-type Si:Sb, 3\", 400 um",
+    "price": "$10.80",
+    "qty": "75",
+    "diam": "3\"",
+    "material": "n-type Si:Sb",
+    "resistivity": "0.01-0.02"
+   },
+   "6530": {
+    "name": "n-type Si:As, 3\", 380 um",
+    "price": "$8.20",
+    "qty": "46",
+    "diam": "3\"",
+    "material": "n-type Si:As",
+    "resistivity": "0.001-0.005 {0.0035-0.0044}"
+   },
+   "12914": {
+    "name": "n-type Si:P, 3\", 381 um",
+    "price": "$64.80",
+    "qty": "25",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "5-10"
+   },
+   "12036": {
+    "name": "n-type Si:P, 3\", 380 um",
+    "price": "$300.00",
+    "qty": "14",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-10"
+   },
+   "11496": {
+    "name": "p-type Si:B, 3\", 380 um",
+    "price": "$98.00",
+    "qty": "25",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "FZ 1.5-2.5"
+   },
+   "10892": {
+    "name": "n-type Si:P, 3\", 6,000 ±50 um",
+    "price": "$128.00",
+    "qty": "30",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ >5,000"
+   },
+   "4210": {
+    "name": "n-type Si:P, 3\", 381 um",
+    "price": "$65.00",
+    "qty": "10",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 100-500"
+   },
+   "4154": {
+    "name": "p-type Si:B, 3\", 360 um",
+    "price": "$140.00",
+    "qty": "3",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-10"
+   },
+   "13301": {
+    "name": "p-type Si:B, 3\", 2,000 um",
+    "price": "$89.80",
+    "qty": "10",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-20"
+   },
+   "5761": {
+    "name": "p-type Si:B, 3\", 225 um",
+    "price": "$28.00",
+    "qty": "11",
+    "diam": "3\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.01-0.02"
+   },
+   "11278": {
+    "name": "n-type Si:P, 3\", 200 um",
+    "price": "$38.00",
+    "qty": "125",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-5"
+   },
+   "12634": {
+    "name": "n-type Si:P, 3\", 5,000 um",
+    "price": "$98.00",
+    "qty": "64",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-100"
+   },
+   "5804": {
+    "name": "n-type Si:P, 3\", 1,400 um",
+    "price": "$28.80",
+    "qty": "50",
+    "diam": "3\"",
+    "material": "n-type Si:P",
+    "resistivity": ">5"
+   },
+   "5580": {
+    "name": "p-type Si:B, 2\", 279 um",
+    "price": "$38.00",
+    "qty": "10",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "FZ >1,000"
+   },
+   "11464": {
+    "name": "p-type Si:B, 2\", 235 um",
+    "price": "$68.40",
+    "qty": "31",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "FZ 1-5"
+   },
+   "13298": {
+    "name": "p-type Si:B, 2\", 280 ±15 um",
+    "price": "$48.00",
+    "qty": "275",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "FZ >5,000"
+   },
+   "2783": {
+    "name": "p-type Si:B, 2\", 331 um",
+    "price": "$9.80",
+    "qty": "22",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "FZ 2,000-5,000"
+   },
+   "2894": {
+    "name": "n-type Si:P, 2\", 900 um",
+    "price": "$45.00",
+    "qty": "13",
+    "diam": "2\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 130-350"
+   },
+   "4032": {
+    "name": "n-type Si:P, 2\", 900 um",
+    "price": "$60.00",
+    "qty": "6",
+    "diam": "2\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 50-100"
+   },
+   "12516": {
+    "name": "n-type Si:P, 2\", 300 um",
+    "price": "$24.00",
+    "qty": "175",
+    "diam": "2\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 5,000-10,000 {7,010-9,980}"
+   },
+   "13709": {
+    "name": "n-type Si:P, 2\", 300 um",
+    "price": "$78.00",
+    "qty": "150",
+    "diam": "2\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ 2,000-5,000"
+   },
+   "7480": {
+    "name": "n-type Si:P, 2\", 300 um",
+    "price": "$18.00",
+    "qty": "21",
+    "diam": "2\"",
+    "material": "n-type Si:P",
+    "resistivity": "FZ NTD 7-8"
+   },
+   "7264": {
+    "name": "n-type Si:Sb, 2\", 280 um",
+    "price": "$38.00",
+    "qty": "15",
+    "diam": "2\"",
+    "material": "n-type Si:Sb",
+    "resistivity": "FZ 0.008-0.015"
+   },
+   "12711": {
+    "name": "Intrinsic Si:-, 2\", 300 um",
+    "price": "$68.00",
+    "qty": "149",
+    "diam": "2\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000 {20,150-67,960}"
+   },
+   "11465": {
+    "name": "Intrinsic Si:-, 2\", 280 um",
+    "price": "$89.60",
+    "qty": "2",
+    "diam": "2\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "12272": {
+    "name": "Intrinsic Si:-, 2\", 280 um",
+    "price": "$39.80",
+    "qty": "9",
+    "diam": "2\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000 {20,378-121,386}"
+   },
+   "13131": {
+    "name": "Intrinsic Si:-, 2\", 280 um",
+    "price": "$39.80",
+    "qty": "195",
+    "diam": "2\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000 {21,788-67,966}"
+   },
+   "12594": {
+    "name": "Intrinsic Si:-, 2\", 280 um",
+    "price": "$29.80",
+    "qty": "25",
+    "diam": "2\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000 {20,210-69,871}"
+   },
+   "12984": {
+    "name": "Intrinsic Si:-, 2\", 280 um",
+    "price": "$32.00",
+    "qty": "50",
+    "diam": "2\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "13694": {
+    "name": "Intrinsic Si:-, 2\", 500 um",
+    "price": "$52.40",
+    "qty": "150",
+    "diam": "2\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "12508": {
+    "name": "Intrinsic Si:-, 2\", 500 um",
+    "price": "$54.00",
+    "qty": "142",
+    "diam": "2\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "13654": {
+    "name": "Intrinsic Si:-, 2\", 500 um",
+    "price": "$47.60",
+    "qty": "350",
+    "diam": "2\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "13383": {
+    "name": "Intrinsic Si:-, 2\", 3,000 um",
+    "price": "$250.00",
+    "qty": "2",
+    "diam": "2\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "13399": {
+    "name": "Intrinsic Si:-, 2\", 3,000 um",
+    "price": "$280.00",
+    "qty": "20",
+    "diam": "2\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "10241": {
+    "name": "Intrinsic Si:-, 2\", 10,000 um",
+    "price": "$680.00",
+    "qty": "6",
+    "diam": "2\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "13619": {
+    "name": "Intrinsic Si:-, 2\", 100 ±10 um",
+    "price": "$100.00",
+    "qty": "90",
+    "diam": "2\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >10,000"
+   },
+   "13665": {
+    "name": "Intrinsic Si:-, 2\", 500 ±10 um",
+    "price": "$48.00",
+    "qty": "150",
+    "diam": "2\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >10,000"
+   },
+   "12310": {
+    "name": "Intrinsic Si:-, 2\", 280 um",
+    "price": "$69.20",
+    "qty": "195",
+    "diam": "2\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000 {20,250-50,072}"
+   },
+   "12538": {
+    "name": "Intrinsic Si:-, 2\", 300 um",
+    "price": "$52.00",
+    "qty": "44",
+    "diam": "2\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000"
+   },
+   "12819": {
+    "name": "Intrinsic Si:-, 2\", 300 um",
+    "price": "$52.00",
+    "qty": "156",
+    "diam": "2\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >20,000 {20,154-38,451}"
+   },
+   "7027": {
+    "name": "p-type Si:Ga, 2\",  um",
+    "price": "$345.00",
+    "qty": "45",
+    "diam": "2\"",
+    "material": "p-type Si:Ga",
+    "resistivity": "0.024-0.036"
+   },
+   "10137": {
+    "name": "p-type Si:B, 2\", 275 um",
+    "price": "$12.00",
+    "qty": "69",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "10-20"
+   },
+   "10691": {
+    "name": "p-type Si:B, 2\", 300 um",
+    "price": "$10.80",
+    "qty": "50",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "5-10"
+   },
+   "11195": {
+    "name": "p-type Si:B, 2\", 775 um",
+    "price": "$18.80",
+    "qty": "50",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-10"
+   },
+   "8130": {
+    "name": "p-type Si:B, 2\", 250 ±10 um",
+    "price": "$11.20",
+    "qty": "293",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.009-0.011"
+   },
+   "13305": {
+    "name": "p-type Si:B, 2\", 254 um",
+    "price": "$15.00",
+    "qty": "25",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.003"
+   },
+   "13059": {
+    "name": "p-type Si:B, 2\", 500 um",
+    "price": "$9.80",
+    "qty": "175",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "8-10"
+   },
+   "13550": {
+    "name": "p-type Si:B, 2\", 300 um",
+    "price": "$8.80",
+    "qty": "725",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "5-10"
+   },
+   "13715": {
+    "name": "p-type Si:B, 2\", 300 um",
+    "price": "$9.20",
+    "qty": "2000",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "5-10"
+   },
+   "12172": {
+    "name": "p-type Si:B, 2\", 280 um",
+    "price": "$13.60",
+    "qty": "150",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "2-5"
+   },
+   "12427": {
+    "name": "p-type Si:B, 2\", 100 ±10 um",
+    "price": "$78.80",
+    "qty": "10",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-10"
+   },
+   "12318": {
+    "name": "p-type Si:B, 2\", 150 um",
+    "price": "$49.80",
+    "qty": "29",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-5 {1-2}"
+   },
+   "10903": {
+    "name": "p-type Si:B, 2\", 254 um",
+    "price": "$32.80",
+    "qty": "25",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-100"
+   },
+   "11938": {
+    "name": "p-type Si:B, 2\", 279 ±10 um",
+    "price": "$12.60",
+    "qty": "25",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-20 {8-16}"
+   },
+   "12447": {
+    "name": "p-type Si:B, 2\", 280 um",
+    "price": "$13.60",
+    "qty": "50",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-3"
+   },
+   "13249": {
+    "name": "p-type Si:B, 2\", 280 um",
+    "price": "$13.80",
+    "qty": "495",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-3"
+   },
+   "10720": {
+    "name": "p-type Si:B, 2\", 775 ±10 um",
+    "price": "$78.00",
+    "qty": "25",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-30"
+   },
+   "13749": {
+    "name": "p-type Si:B, 2\", 1,000 um",
+    "price": "$12.80",
+    "qty": "250",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-10"
+   },
+   "13608": {
+    "name": "p-type Si:B, 2\", 1,500 um",
+    "price": "$40.00",
+    "qty": "25",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-10"
+   },
+   "8010": {
+    "name": "p-type Si:Ga, 2\", 280 um",
+    "price": "$52.80",
+    "qty": "50",
+    "diam": "2\"",
+    "material": "p-type Si:Ga",
+    "resistivity": "0.76-1.00"
+   },
+   "13374": {
+    "name": "p-type Si:B, 2\", 275 um",
+    "price": "$7.20",
+    "qty": "475",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.2-0.4"
+   },
+   "11261": {
+    "name": "p-type Si:B, 2\", 279 um",
+    "price": "$8.80",
+    "qty": "16",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.08-0.12"
+   },
+   "12463": {
+    "name": "p-type Si:B, 2\", 279 um",
+    "price": "$9.80",
+    "qty": "50",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.08-0.12"
+   },
+   "12241": {
+    "name": "p-type Si:B, 2\", 525 um",
+    "price": "$9.80",
+    "qty": "25",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.01-0.02"
+   },
+   "10884": {
+    "name": "p-type Si:B, 2\", 300 um",
+    "price": "$12.00",
+    "qty": "15",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005"
+   },
+   "11579": {
+    "name": "p-type Si:B, 2\", 300 um",
+    "price": "$7.80",
+    "qty": "22",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005"
+   },
+   "12838": {
+    "name": "p-type Si:B, 2\", 300 um",
+    "price": "$7.80",
+    "qty": "225",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005"
+   },
+   "7315": {
+    "name": "p-type Si:B, 2\", 300 um",
+    "price": "$10.00",
+    "qty": "20",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005"
+   },
+   "13576": {
+    "name": "p-type Si:B, 2\", 325 um",
+    "price": "$30.80",
+    "qty": "75",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005"
+   },
+   "12436": {
+    "name": "p-type Si:B, 2\", 350 um",
+    "price": "$26.00",
+    "qty": "65",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005"
+   },
+   "12967": {
+    "name": "p-type Si:B, 2\", 525 um",
+    "price": "$12.40",
+    "qty": "25",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.002"
+   },
+   "13714": {
+    "name": "p-type Si:B, 2\", 525 um",
+    "price": "$12.40",
+    "qty": "100",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "<0.005"
+   },
+   "13204": {
+    "name": "p-type Si:B, 2\", 280 um",
+    "price": "$8.80",
+    "qty": "225",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "5-10"
+   },
+   "6744": {
+    "name": "p-type Si:B, 2\", 330 um",
+    "price": "$8.00",
+    "qty": "175",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "5-30"
+   },
+   "13138": {
+    "name": "p-type Si:B, 2\", 275 um",
+    "price": "$12.80",
+    "qty": "150",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.1-0.3"
+   },
+   "11570": {
+    "name": "p-type Si:B, 2\", 600 um",
+    "price": "$26.30",
+    "qty": "9",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.01-0.05"
+   },
+   "12140": {
+    "name": "p-type Si:B, 2\", 280 um",
+    "price": "$10.80",
+    "qty": "50",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005 {0.002-0.004}"
+   },
+   "13611": {
+    "name": "p-type Si:B, 2\", 280 um",
+    "price": "$10.80",
+    "qty": "400",
+    "diam": "2\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005"
+   },
+   "6031": {
+    "name": "n-type Si:P, 2\", 280 um",
+    "price": "$19.80",
+    "qty": "14",
+    "diam": "2\"",
+    "material": "n-type Si:P",
+    "resistivity": "19-33"
+   },
+   "13165": {
+    "name": "n-type Si:P, 2\", 300 um",
+    "price": "$28.00",
+    "qty": "200",
+    "diam": "2\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-5"
+   },
+   "13330": {
+    "name": "n-type Si:P, 2\", 5,000 um",
+    "price": "$98.00",
+    "qty": "74",
+    "diam": "2\"",
+    "material": "n-type Si:P",
+    "resistivity": "25-40"
+   },
+   "13133": {
+    "name": "n-type Si:P, 2\", 300 um",
+    "price": "$12.00",
+    "qty": "250",
+    "diam": "2\"",
+    "material": "n-type Si:P",
+    "resistivity": "10-30"
+   },
+   "12847": {
+    "name": "n-type Si:P, 2\", 5,000 um",
+    "price": "$98.00",
+    "qty": "9",
+    "diam": "2\"",
+    "material": "n-type Si:P",
+    "resistivity": "10-35 {20-35}"
+   },
+   "13282": {
+    "name": "n-type Si:P, 2\", 5,000 um",
+    "price": "$98.00",
+    "qty": "50",
+    "diam": "2\"",
+    "material": "n-type Si:P",
+    "resistivity": "10-35"
+   },
+   "13738": {
+    "name": "n-type Si:P, 2\", 280 um",
+    "price": "$8.80",
+    "qty": "2000",
+    "diam": "2\"",
+    "material": "n-type Si:P",
+    "resistivity": "3-9"
+   },
+   "11425": {
+    "name": "n-type Si:P, 2\", 190 ±10 um",
+    "price": "$298.00",
+    "qty": "31",
+    "diam": "2\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-10"
+   },
+   "13182": {
+    "name": "n-type Si:P, 2\", 381 um",
+    "price": "$24.50",
+    "qty": "100",
+    "diam": "2\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-10"
+   },
+   "13691": {
+    "name": "n-type Si:P, 2\", 254 ±7.5 um",
+    "price": "$88.40",
+    "qty": "50",
+    "diam": "2\"",
+    "material": "n-type Si:P",
+    "resistivity": "0.7-1.3"
+   },
+   "12954": {
+    "name": "n-type Si:P, 2\", 508 ±8 um",
+    "price": "$88.00",
+    "qty": "50",
+    "diam": "2\"",
+    "material": "n-type Si:P",
+    "resistivity": "0.7-1.3"
+   },
+   "12958": {
+    "name": "n-type Si:P, 2\", 635 ±8 um",
+    "price": "$98.00",
+    "qty": "62",
+    "diam": "2\"",
+    "material": "n-type Si:P",
+    "resistivity": "0.7-1.3"
+   },
+   "12442": {
+    "name": "n-type Si:P, 2\", 5,000 um",
+    "price": "$120.00",
+    "qty": "3",
+    "diam": "2\"",
+    "material": "n-type Si:P",
+    "resistivity": "0.05-0.15"
+   },
+   "12839": {
+    "name": "n-type Si:Sb, 2\", 300 um",
+    "price": "$8.80",
+    "qty": "175",
+    "diam": "2\"",
+    "material": "n-type Si:Sb",
+    "resistivity": "0.01-0.02"
+   },
+   "12738": {
+    "name": "n-type Si:P, 2\", 5,000 um",
+    "price": "$108.00",
+    "qty": "9",
+    "diam": "2\"",
+    "material": "n-type Si:P",
+    "resistivity": "0.01-0.10"
+   },
+   "13500": {
+    "name": "n-type Si:P, 2\", 5,000 um",
+    "price": "$98.00",
+    "qty": "60",
+    "diam": "2\"",
+    "material": "n-type Si:P",
+    "resistivity": "0.01-0.10"
+   },
+   "12342": {
+    "name": "n-type Si:As, 2\", 300 um",
+    "price": "$9.00",
+    "qty": "475",
+    "diam": "2\"",
+    "material": "n-type Si:As",
+    "resistivity": "0.001-0.005"
+   },
+   "7827": {
+    "name": "n-type Si:As, 2\", 170 ±10 um",
+    "price": "$18.80",
+    "qty": "25",
+    "diam": "2\"",
+    "material": "n-type Si:As",
+    "resistivity": "<0.005 {0.002-0.004}"
+   },
+   "13512": {
+    "name": "n-type Si:P, 2\", 5,000 ±50 um",
+    "price": "$98.00",
+    "qty": "100",
+    "diam": "2\"",
+    "material": "n-type Si:P",
+    "resistivity": ">20"
+   },
+   "2995": {
+    "name": "n-type Si:P, 2\", 600 um",
+    "price": "$46.80",
+    "qty": "3",
+    "diam": "2\"",
+    "material": "n-type Si:P",
+    "resistivity": "~10"
+   },
+   "12446": {
+    "name": "n-type Si:P, 2\", 300 um",
+    "price": "$9.40",
+    "qty": "25",
+    "diam": "2\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-10"
+   },
+   "13313": {
+    "name": "n-type Si:P, 2\", 300 um",
+    "price": "$9.40",
+    "qty": "1000",
+    "diam": "2\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-10"
+   },
+   "4878": {
+    "name": "n-type Si:P, 2\", 6,000 um",
+    "price": "$88.20",
+    "qty": "1",
+    "diam": "2\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-10"
+   },
+   "11360": {
+    "name": "n-type Si:Sb, 2\", 300 um",
+    "price": "$8.80",
+    "qty": "75",
+    "diam": "2\"",
+    "material": "n-type Si:Sb",
+    "resistivity": "0.008-0.020"
+   },
+   "13446": {
+    "name": "n-type Si:As, 2\", 279 um",
+    "price": "$12.80",
+    "qty": "375",
+    "diam": "2\"",
+    "material": "n-type Si:As",
+    "resistivity": "0.001-0.005"
+   },
+   "11742": {
+    "name": "n-type Si:As, 2\", 500 um",
+    "price": "$9.80",
+    "qty": "25",
+    "diam": "2\"",
+    "material": "n-type Si:As",
+    "resistivity": "0.001-0.005"
+   },
+   "12624": {
+    "name": "n-type Si:As, 2\", 500 um",
+    "price": "$9.80",
+    "qty": "50",
+    "diam": "2\"",
+    "material": "n-type Si:As",
+    "resistivity": "0.001-0.005"
+   },
+   "10990": {
+    "name": "n-type Si:As, 2\", 5,000 ±50 um",
+    "price": "$68.80",
+    "qty": "5",
+    "diam": "2\"",
+    "material": "n-type Si:As",
+    "resistivity": "0.001-0.005"
+   },
+   "12806": {
+    "name": "n-type Si:As, 2\", 5,000 ±50 um",
+    "price": "$98.00",
+    "qty": "27",
+    "diam": "2\"",
+    "material": "n-type Si:As",
+    "resistivity": "<0.003 {0.0020-0.0025}"
+   },
+   "13339": {
+    "name": "n-type Si:As, 2\", 5,000 ±50 um",
+    "price": "$98.00",
+    "qty": "104",
+    "diam": "2\"",
+    "material": "n-type Si:As",
+    "resistivity": "<0.003"
+   },
+   "6649": {
+    "name": "n-type Si:As, 2\", 380 um",
+    "price": "$8.80",
+    "qty": "25",
+    "diam": "2\"",
+    "material": "n-type Si:As",
+    "resistivity": "0.001-0.005"
+   },
+   "12438": {
+    "name": "n-type Si:P, 2\", 5,000 ±50 um",
+    "price": "$98.00",
+    "qty": "60",
+    "diam": "2\"",
+    "material": "n-type Si:P",
+    "resistivity": ">20"
+   },
+   "12705": {
+    "name": "n-type Si:P, 2\", 5,000 um",
+    "price": "$98.00",
+    "qty": "10",
+    "diam": "2\"",
+    "material": "n-type Si:P",
+    "resistivity": ">20"
+   },
+   "12815": {
+    "name": "n-type Si:Sb, 2\", 300 um",
+    "price": "$48.00",
+    "qty": "5",
+    "diam": "2\"",
+    "material": "n-type Si:Sb",
+    "resistivity": "<0.1"
+   },
+   "13267": {
+    "name": "Intrinsic Si:-, 1\", 300 um",
+    "price": "$29.50",
+    "qty": "68",
+    "diam": "1\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >10,000"
+   },
+   "13653": {
+    "name": "Intrinsic Si:-, 1\", 300 um",
+    "price": "$28.00",
+    "qty": "200",
+    "diam": "1\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >10,000"
+   },
+   "5427": {
+    "name": "Intrinsic Si:-, 1\", 500 um",
+    "price": "$24.00",
+    "qty": "8",
+    "diam": "1\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >15,000"
+   },
+   "13419": {
+    "name": "p-type Si:B, 1\", 300 um",
+    "price": "$12.80",
+    "qty": "150",
+    "diam": "1\"",
+    "material": "p-type Si:B",
+    "resistivity": "10-30"
+   },
+   "12520": {
+    "name": "p-type Si:B, 1\", 500 um",
+    "price": "$16.80",
+    "qty": "50",
+    "diam": "1\"",
+    "material": "p-type Si:B",
+    "resistivity": "10-30"
+   },
+   "13062": {
+    "name": "p-type Si:B, 1\", 500 um",
+    "price": "$16.80",
+    "qty": "350",
+    "diam": "1\"",
+    "material": "p-type Si:B",
+    "resistivity": "10-30"
+   },
+   "10511": {
+    "name": "p-type Si:B, 1\", 100 ±15 um",
+    "price": "$90.00",
+    "qty": "40",
+    "diam": "1\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-10"
+   },
+   "11683": {
+    "name": "p-type Si:B, 1\", 275 um",
+    "price": "$12.00",
+    "qty": "24",
+    "diam": "1\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-20"
+   },
+   "12084": {
+    "name": "p-type Si:B, 1\", 275 um",
+    "price": "$15.80",
+    "qty": "97",
+    "diam": "1\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-20"
+   },
+   "12925": {
+    "name": "p-type Si:B, 1\", 300 um",
+    "price": "$48.00",
+    "qty": "100",
+    "diam": "1\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-30"
+   },
+   "11563": {
+    "name": "p-type Si:B, 24mm, 300 um",
+    "price": "$12.00",
+    "qty": "60",
+    "diam": "24mm",
+    "material": "p-type Si:B",
+    "resistivity": "1-100"
+   },
+   "12249": {
+    "name": "p-type Si:B, 1\", 300 um",
+    "price": "$18.60",
+    "qty": "47",
+    "diam": "1\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-10"
+   },
+   "12441": {
+    "name": "p-type Si:B, 1\", 300 um",
+    "price": "$16.00",
+    "qty": "75",
+    "diam": "1\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-10 {2-8}"
+   },
+   "13056": {
+    "name": "p-type Si:B, 1\", 300 um",
+    "price": "$16.00",
+    "qty": "175",
+    "diam": "1\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-10"
+   },
+   "13191": {
+    "name": "p-type Si:B, 1\", 300 um",
+    "price": "$16.00",
+    "qty": "625",
+    "diam": "1\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-10"
+   },
+   "13586": {
+    "name": "p-type Si:B, 1\", 525 um",
+    "price": "$47.60",
+    "qty": "125",
+    "diam": "1\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-30"
+   },
+   "10055": {
+    "name": "p-type Si:B, 1\", 525 ±10 um",
+    "price": "$16.00",
+    "qty": "13",
+    "diam": "1\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-30"
+   },
+   "10220": {
+    "name": "p-type Si:B, 1\", 525 ±10 um",
+    "price": "$16.00",
+    "qty": "8",
+    "diam": "1\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-30"
+   },
+   "11461": {
+    "name": "p-type Si:B, 1\", 525 ±10 um",
+    "price": "$12.00",
+    "qty": "95",
+    "diam": "1\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-30"
+   },
+   "5092": {
+    "name": "p-type Si:B, 1\", 275 um",
+    "price": "$16.00",
+    "qty": "25",
+    "diam": "1\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.015-0.020"
+   },
+   "6879": {
+    "name": "p-type Si:B, 1\", 275 um",
+    "price": "$16.80",
+    "qty": "9",
+    "diam": "1\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.0022-0.0025"
+   },
+   "12175": {
+    "name": "p-type Si:B, 1\", 525 um",
+    "price": "$11.80",
+    "qty": "13",
+    "diam": "1\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005"
+   },
+   "12299": {
+    "name": "p-type Si:B, 1\", 525 um",
+    "price": "$11.80",
+    "qty": "25",
+    "diam": "1\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005"
+   },
+   "12825": {
+    "name": "p-type Si:B, 25.4±0.1mm, 525 um",
+    "price": "$12.80",
+    "qty": "175",
+    "diam": "25.4±0.1mm",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005"
+   },
+   "7591": {
+    "name": "p-type Si:B, 1\", 525 um",
+    "price": "$14.00",
+    "qty": "22",
+    "diam": "1\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-0.005 {0.0030-0.0045}"
+   },
+   "12665": {
+    "name": "n-type Si:P, 1\", 275 um",
+    "price": "$38.00",
+    "qty": "75",
+    "diam": "1\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-20 {1-7}"
+   },
+   "11684": {
+    "name": "n-type Si:P, 1\", 275 um",
+    "price": "$12.80",
+    "qty": "21",
+    "diam": "1\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-20 {1.5-8.4}"
+   },
+   "12804": {
+    "name": "n-type Si:P, 1\", 275 um",
+    "price": "$12.80",
+    "qty": "250",
+    "diam": "1\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-20"
+   },
+   "13725": {
+    "name": "n-type Si:P, 1\", 500 um",
+    "price": "$17.90",
+    "qty": "300",
+    "diam": "1\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-100"
+   },
+   "6179": {
+    "name": "n-type Si:P, 1\", 1,500 um",
+    "price": "$60.00",
+    "qty": "1",
+    "diam": "1\"",
+    "material": "n-type Si:P",
+    "resistivity": "1-20"
+   },
+   "6595": {
+    "name": "n-type Si:P, 1\", 525 um",
+    "price": "$22.00",
+    "qty": "58",
+    "diam": "1\"",
+    "material": "n-type Si:P",
+    "resistivity": "0.05-0.15"
+   },
+   "11038": {
+    "name": "n-type Si:As, 1\", 300 um",
+    "price": "$50.00",
+    "qty": "5",
+    "diam": "1\"",
+    "material": "n-type Si:As",
+    "resistivity": "0.001-0.005"
+   },
+   "10063": {
+    "name": "p-type Si:B, 1\", 275 um",
+    "price": "$16.80",
+    "qty": "25",
+    "diam": "1\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-20"
+   },
+   "8030": {
+    "name": "p-type Si:B, 1\", 525 um",
+    "price": "$16.80",
+    "qty": "200",
+    "diam": "1\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-30"
+   },
+   "11554": {
+    "name": "p-type Si:B, 1\", 1,000±50μm um",
+    "price": "$28.00",
+    "qty": "25",
+    "diam": "1\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-30"
+   },
+   "12725": {
+    "name": "p-type Si:B, 1\", 3,000 ±50 um",
+    "price": "$53.60",
+    "qty": "25",
+    "diam": "1\"",
+    "material": "p-type Si:B",
+    "resistivity": "1-30"
+   },
+   "10195": {
+    "name": "p-type Si:B, 1\", 525 um",
+    "price": "$19.80",
+    "qty": "25",
+    "diam": "1\"",
+    "material": "p-type Si:B",
+    "resistivity": "0.001-30.000"
+   },
+   "6446": {
+    "name": "Intrinsic Si:-, 0.5\", 12,700 ±50 um",
+    "price": "$150.00",
+    "qty": "1",
+    "diam": "0.5\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >10,000"
+   },
+   "4427": {
+    "name": "Intrinsic Si:-, 0.39\", 27,870 ±100 um",
+    "price": "$180.00",
+    "qty": "8",
+    "diam": "0.39\"",
+    "material": "Intrinsic Si:-",
+    "resistivity": "FZ >10,000"
+   },
+   "12050": {
+    "name": "n-type Si:P, 10.0 ±0.2 mm, 1,500 ±50 um",
+    "price": "$113.20",
+    "qty": "6",
+    "diam": "10.0 ±0.2 mm",
+    "material": "n-type Si:P",
+    "resistivity": ""
+   }
+  }
+ },
+ "ENF Technology Co., Ltd.": {
+  "kinds": [
+   "Химикаты"
+  ],
+  "link": "https://www.enftech.com/en/business/process-chemical/",
+  "status": "ok",
+  "hash": "860322bd8e3242e7a319e2d5abe6e88c8b4fcc8d",
+  "length": 28953
+ },
+ "Ecolab Life Sciences": {
+  "kinds": [
+   "Химикаты"
+  ],
+  "link": "https://en-it.ecolab.com/offerings/klerwipe-alcohol-pouch-and-mop-wipes-for-cleanrooms",
+  "status": "unreachable",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ "Efficient Power Conversion (EPC)": {
+  "kinds": [
+   "Транзисторы"
+  ],
+  "link": "https://epc-co.com/epc/",
+  "status": "ok",
+  "hash": "b8cb9ac452b7d4178e8fa42992472e5f3730a4de",
+  "length": 17799
+ },
+ "Egide Group": {
+  "kinds": [
+   "Корпуса"
+  ],
+  "link": "https://www.egide-group.com/en",
+  "status": "unreachable",
+  "error": "HTTP Error 500: Internal Server Error"
+ },
+ "Entegris": {
+  "kinds": [
+   "Химикаты"
+  ],
+  "link": "https://www.entegris.com/en/home.html",
+  "status": "ok",
+  "hash": "9207419b74069db738cc0b9d889dee1003aba6e6",
+  "length": 43556
+ },
+ "FUJIFILM Electronic Materials": {
+  "kinds": [
+   "Химикаты"
+  ],
+  "link": "https://www.fujifilm.com/us/en/business/semiconductor-materials",
+  "status": "ok",
+  "hash": "7ff04eac30c45be8f735c478a301c2f97d80f19f",
+  "length": 3442
+ },
+ "Fuji Electric": {
+  "kinds": [
+   "Транзисторы"
+  ],
+  "link": "https://www.fujielectric.com/products/semiconductors_devices/semiconductor/",
+  "status": "ok",
+  "hash": "db12b3ace9facb7d2677b7c3e15a2cc9a7027177",
+  "length": 8034
+ },
+ "GFS Chemicals, Inc.": {
+  "kinds": [
+   "Химикаты"
+  ],
+  "link": "https://www.gfschemicals.com/acids-bases-1/ppb-grade-acids/",
+  "status": "ok",
+  "hash": "53ef40f710a248b62e818f4ea49b6ce83c03f821",
+  "length": 319824
+ },
+ "GaN Systems (Infineon)": {
+  "kinds": [
+   "Транзисторы"
+  ],
+  "link": "https://gansystems.com/gan-transistors/",
+  "status": "unreachable",
+  "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+ },
+ "GeneSiC Semiconductor": {
+  "kinds": [
+   "Транзисторы"
+  ],
+  "link": "https://www.genesicsemi.com/sic-mosfet/",
+  "status": "unreachable",
+  "error": "HTTP Error 500: Internal Server Error"
+ },
+ "Ginechip": {
+  "kinds": [
+   "Пластины"
+  ],
+  "link": "https://ginechip.com/silicon-wafer-substrate/prime-wafer",
+  "status": "ok",
+  "hash": "cb171be1d083a60946c56d71a01d33f06d7d3d5c",
+  "length": 27699
+ },
+ "GlobalWafers Co., Ltd.": {
+  "kinds": [
+   "Пластины"
+  ],
+  "link": "https://www.sas-globalwafers.com/en/",
+  "status": "unreachable",
+  "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Missing Subject Key Identifier (_ssl.c:1082)>"
+ },
+ "Hangzhou Silan Microelectronics": {
+  "kinds": [
+   "Транзисторы"
+  ],
+  "link": "https://www.silan.com.cn/en/",
+  "status": "ok",
+  "hash": "1e631ca1d38a393867e245cd6ef02f2cd6b83fa5",
+  "length": 22926
+ },
+ "Hantong Resources": {
+  "kinds": [
+   "Химикаты"
+  ],
+  "link": "https://hantongchem.com/electronic-chemicals/",
+  "status": "ok",
+  "hash": "fa7a8b22d326ec8a182da2dd17c5d50ace1c052a",
+  "length": 27448
+ },
+ "Highpuris": {
+  "kinds": [
+   "Химикаты"
+  ],
+  "link": "https://www.highpuris.com/semiconductor/",
+  "status": "ok",
+  "hash": "6248da63ca5c118d790e13ffb738e72b6fcf6c6c",
+  "length": 77324
+ },
+ "Hitachi Energy": {
+  "kinds": [
+   "Транзисторы"
+  ],
+  "link": "https://www.hitachienergy.com/products-and-solutions/semiconductors",
+  "status": "ok",
+  "hash": "42ddac32b7c89a8d74e32f00fb52e8db7df5d95d",
+  "length": 78154
+ },
+ "Infineon Technologies": {
+  "kinds": [
+   "Транзисторы"
+  ],
+  "link": "https://www.infineon.com/cms/en/product/power/mosfet/silicon-carbide/",
+  "status": "ok",
+  "hash": "c5eada8677cff59f8bf64ec3d61109dc035f16d6",
+  "length": 139214
+ },
+ "Innoscience": {
+  "kinds": [
+   "Транзисторы"
+  ],
+  "link": "https://www.innoscience.com/",
+  "status": "ok",
+  "hash": "5fcd53cf1d2dc660e1d63e52c2c23560c59ca112",
+  "length": 14995
+ },
+ "JCET Group": {
+  "kinds": [
+   "Корпуса"
+  ],
+  "link": "https://www.jcetglobal.com/",
+  "status": "unreachable",
+  "error": "The read operation timed out"
+ },
+ "Kanto Chemical Co., Inc.": {
+  "kinds": [
+   "Химикаты"
+  ],
+  "link": "https://www.kanto.co.jp/english/products/denshi.html",
+  "status": "ok",
+  "hash": "186df860cd458023f1269c24388966335b15c41c",
+  "length": 3374
+ },
+ "Kishida Chemical Co., Ltd.": {
+  "kinds": [
+   "Химикаты"
+  ],
+  "link": "https://www.kishida.co.jp/en/product/chemical/",
+  "status": "ok",
+  "hash": "4806eeb506831c44c75ac27758ba67f88724e6dc",
+  "length": 15995
+ },
+ "Kyocera Corporation (Ceramic Packages)": {
+  "kinds": [
+   "Корпуса"
+  ],
+  "link": "https://global.kyocera.com/prdct/semicon/",
+  "status": "ok",
+  "hash": "b86bfe0ea90683d32b2e96d1dbeab9002951b8b4",
+  "length": 3942
+ },
+ "Littelfuse (IXYS)": {
+  "kinds": [
+   "Транзисторы"
+  ],
+  "link": "https://www.littelfuse.com/products/power-semiconductors",
+  "status": "unreachable",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ "MTI Corporation": {
+  "kinds": [
+   "Пластины"
+  ],
+  "link": "https://mtixtl.com",
+  "status": "ok",
+  "hash": "4d382cd5886984b33c7daefb5145e60e9b798048",
+  "length": 97313
+ },
+ "Merck KGaA (EMD Electronics)": {
+  "kinds": [
+   "Химикаты"
+  ],
+  "link": "https://www.merckgroup.com/en/expertise/semiconductors.html",
+  "status": "unreachable",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ "MicroChemicals GmbH": {
+  "kinds": [
+   "Химикаты"
+  ],
+  "link": "https://www.microchemicals.com/products/solvents.html",
+  "status": "ok",
+  "hash": "742ce431b2abe5b0d2530e57d65edf48f8cd95b2",
+  "length": 26519
+ },
+ "Microchip Technology": {
+  "kinds": [
+   "Транзисторы"
+  ],
+  "link": "https://www.microchip.com/en-us/products/power-management/sic-power-devices",
+  "status": "unreachable",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ "Micross Components": {
+  "kinds": [
+   "Корпуса"
+  ],
+  "link": "https://www.micross.com/",
+  "status": "ok",
+  "hash": "84fc917f6692d96a82f16488f9217799b58badb2",
+  "length": 38484
+ },
+ "Mitsubishi Electric": {
+  "kinds": [
+   "Транзисторы"
+  ],
+  "link": "https://www.mitsubishielectric.com/semiconductors/",
+  "status": "ok",
+  "hash": "891b368f6105f792b1442318efddf9de7e650022",
+  "length": 6389
+ },
+ "Morita Chemical Industries Co., Ltd.": {
+  "kinds": [
+   "Химикаты"
+  ],
+  "link": "https://www.morita-kagaku.co.jp/en/products/hafce/",
+  "status": "ok",
+  "hash": "9cdf0cd44126bb05d241f03a14ea9e147282be53",
+  "length": 1710
+ },
+ "NGK Corporation (HTCC Ceramic Packages)": {
+  "kinds": [
+   "Корпуса"
+  ],
+  "link": "https://www.ngk-global.com/product/htcc.html",
+  "status": "ok",
+  "hash": "25604815a063882a76fea74434ec721c5104b40e",
+  "length": 9480
+ },
+ "NOVA Electronic Materials, LLC": {
+  "kinds": [
+   "Пластины"
+  ],
+  "link": "https://novawafers.com",
+  "status": "ok",
+  "hash": "e739080ba88f0b31a2b6e6f193bd664d8bcc19b4",
+  "length": 2925
+ },
+ "Navitas Semiconductor": {
+  "kinds": [
+   "Транзисторы"
+  ],
+  "link": "https://navitassemi.com/",
+  "status": "ok",
+  "hash": "b89fb4744889342150ae75ebb5930e1cfa8c7984",
+  "length": 172
+ },
+ "Nexperia": {
+  "kinds": [
+   "Транзисторы"
+  ],
+  "link": "https://www.nexperia.com/products/mosfets/",
+  "status": "unreachable",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ "Ossila Ltd": {
+  "kinds": [
+   "Пластины"
+  ],
+  "link": "https://www.ossila.com",
+  "status": "ok",
+  "hash": "cf82b598929db6c99da44b733e4e649fa680aec7",
+  "length": 80745
+ },
+ "Polishing Corporation of America (PCOA)": {
+  "kinds": [
+   "Пластины"
+  ],
+  "link": "https://pcasilicon.com",
+  "status": "ok",
+  "hash": "134d6b82c940b39cb7dc327901e15a688400de36",
+  "length": 591665
+ },
+ "Pure Wafer": {
+  "kinds": [
+   "Пластины"
+  ],
+  "link": "https://purewafer.com",
+  "status": "ok",
+  "hash": "fc882ee5304e9f92777c1ffbc014911e8ffb28e5",
+  "length": 32938
+ },
+ "QP Technologies (Promex)": {
+  "kinds": [
+   "Корпуса"
+  ],
+  "link": "https://www.qptechnologies.com/services/ic-assembly/plastic-overmolded-qfn-over-tooled/",
+  "status": "ok",
+  "hash": "73869fc8c7dcaaf8f3e773e4f53ccee529c6402a",
+  "length": 111688
+ },
+ "ROHM Semiconductor": {
+  "kinds": [
+   "Транзисторы"
+  ],
+  "link": "https://www.rohm.com/products/sic-power-devices/sic-mosfet",
+  "status": "ok",
+  "hash": "8026504883dd813223c2b9311cc9d16e73a251c6",
+  "length": 429081
+ },
+ "Rocky Mountain Reagents": {
+  "kinds": [
+   "Химикаты"
+  ],
+  "link": "https://rmreagents.com/semiconductor-manufacturing-chemicals-a-guide-to-high-purity-grades-and-sourcing/",
+  "status": "unreachable",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ "SACHEM, Inc.": {
+  "kinds": [
+   "Химикаты"
+  ],
+  "link": "https://www.sacheminc.com/products/etchants-cleaners-semiconductor/",
+  "status": "ok",
+  "hash": "e701e38026b44c547cd9bdde8cb25e43940a0180",
+  "length": 199353
+ },
+ "SCHOTT Electronic Packaging": {
+  "kinds": [
+   "Корпуса"
+  ],
+  "link": "https://www.schott.com/en-us/electronic-packaging",
+  "status": "unreachable",
+  "error": "HTTP Error 429: Too Many Requests"
+ },
+ "SIEGERT WAFER GmbH": {
+  "kinds": [
+   "Пластины"
+  ],
+  "link": "https://www.siegertwafer.com",
+  "status": "ok",
+  "hash": "848bc36f479b5576492afbea8776343ac2ffdbeb",
+  "length": 3569
+ },
+ "SK Siltron Co., Ltd.": {
+  "kinds": [
+   "Пластины"
+  ],
+  "link": "https://www.sksiltron.com",
+  "status": "ok",
+  "hash": "b1096c776355591a9b2ff5fc6a4c094481089114",
+  "length": 43
+ },
+ "STMicroelectronics": {
+  "kinds": [
+   "Транзисторы"
+  ],
+  "link": "https://www.st.com/en/power-transistors/sic-mosfets.html",
+  "status": "unreachable",
+  "error": "The read operation timed out"
+ },
+ "SUMCO Corporation": {
+  "kinds": [
+   "Пластины"
+  ],
+  "link": "https://www.sumcosi.com/english/",
+  "status": "ok",
+  "hash": "ab178f531dfcfb76027d2a724619cc45057b2c6c",
+  "length": 7306
+ },
+ "SemiQ": {
+  "kinds": [
+   "Транзисторы"
+  ],
+  "link": "https://semiq.com/",
+  "status": "ok",
+  "hash": "795cba777f2677c29cab767b5e0ebf97992d468a",
+  "length": 319175
+ },
+ "Semikron Danfoss": {
+  "kinds": [
+   "Транзисторы"
+  ],
+  "link": "https://www.semikron-danfoss.com/products",
+  "status": "ok",
+  "hash": "9c59aa0b66d334adc496d8955490ac3f3f7cbdc0",
+  "length": 248517
+ },
+ "Si-Mat Silicon Materials": {
+  "kinds": [
+   "Пластины"
+  ],
+  "link": "https://www.si-mat.com/en/",
+  "status": "ok",
+  "hash": "8bc4b993a459ad39d8b40bb45176b1e8e7378974",
+  "length": 80530
+ },
+ "Silicon Valley Microelectronics (SVM)": {
+  "kinds": [
+   "Пластины"
+  ],
+  "link": "https://svmi.com",
+  "status": "ok",
+  "hash": "3e23e9b4a9f1d519498d611b1fa3a7fc4fc68bc4",
+  "length": 33197
+ },
+ "Siltronic AG": {
+  "kinds": [
+   "Пластины"
+  ],
+  "link": "https://www.siltronic.com",
+  "status": "ok",
+  "hash": "4a715036594c4a2b322d0593fb31136ace1ce0c6",
+  "length": 11083
+ },
+ "Solstice Advanced Materials": {
+  "kinds": [
+   "Химикаты"
+  ],
+  "link": "https://www.solstice.com/us/en/products/advanced-semiconductor-materials/electronic-chemicals/straight-acids-and-bases",
+  "status": "ok",
+  "hash": "fc52ad33a6e6436ca13a1e49781ae9cf95754d1c",
+  "length": 12503
+ },
+ "Soulbrain Co., Ltd.": {
+  "kinds": [
+   "Химикаты"
+  ],
+  "link": "https://www.soulbrain.co.kr/en/m21.php",
+  "status": "ok",
+  "hash": "c979d0d05b73f77eb92bca70d9bde255db207d37",
+  "length": 9890
+ },
+ "Spectrum Semiconductor Materials": {
+  "kinds": [
+   "Корпуса"
+  ],
+  "link": "https://spectrum-semi.com/products/power-package",
+  "status": "ok",
+  "hash": "d6c1a7ace6ce34e45c5bf5c60864857ff66d840a",
+  "length": 9927
+ },
+ "StarPower Semiconductor": {
+  "kinds": [
+   "Транзисторы"
+  ],
+  "link": "https://starpowereurope.com/",
+  "status": "unreachable",
+  "error": "HTTP Error 502: Bad Gateway"
+ },
+ "Stella Chemifa Corporation": {
+  "kinds": [
+   "Химикаты"
+  ],
+  "link": "https://www.stella-chemifa.co.jp/english/business/chemical/",
+  "status": "ok",
+  "hash": "b3684a14dff6473c53a502439fcaec331866a8ef",
+  "length": 5069
+ },
+ "StratEdge Corporation": {
+  "kinds": [
+   "Корпуса"
+  ],
+  "link": "https://www.stratedge.com/",
+  "status": "ok",
+  "hash": "4146be1659994199892139f11e8d373e0e71ba4e",
+  "length": 6599
+ },
+ "Thermo Fisher Scientific": {
+  "kinds": [
+   "Химикаты"
+  ],
+  "link": "https://www.thermofisher.com/",
+  "status": "ok",
+  "hash": "a19eaa452002777b835d0f90058d9b8f7e6487ae",
+  "length": 410076
+ },
+ "Tier 1 Silicon": {
+  "kinds": [
+   "Пластины"
+  ],
+  "link": "https://tier1silicon.com",
+  "status": "ok",
+  "hash": "896b5261bee17503e39805cf218cf03f6450e00c",
+  "length": 90967
+ },
+ "Tongfu Microelectronics (TFME)": {
+  "kinds": [
+   "Корпуса"
+  ],
+  "link": "https://en.tfme.com/",
+  "status": "ok",
+  "hash": "e9f830dc658b1ab5b4a605e469baf6655d87bb5a",
+  "length": 11900
+ },
+ "Toshiba Electronic Devices": {
+  "kinds": [
+   "Транзисторы"
+  ],
+  "link": "https://toshiba.semicon-storage.com/",
+  "status": "unreachable",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ "UTAC Group": {
+  "kinds": [
+   "Корпуса"
+  ],
+  "link": "https://utacgroup.com/",
+  "status": "ok",
+  "hash": "dac8c0adab21c9b7bd903b8cb10343fcd63fee7f",
+  "length": 56468
+ },
+ "Unisem Group": {
+  "kinds": [
+   "Корпуса"
+  ],
+  "link": "https://www.unisemgroup.com/",
+  "status": "ok",
+  "hash": "32346514b383b40808469d31c6a3f5ebe49def1f",
+  "length": 51893
+ },
+ "UniversityWafer": {
+  "kinds": [
+   "Пластины"
+  ],
+  "link": "https://universitywafer.com/silicon-wafer.html",
+  "status": "ok",
+  "hash": "f01bb76f3c771252363f8d4a05cc3c1808a83868",
+  "length": 14920
+ },
+ "Vishay Intertechnology": {
+  "kinds": [
+   "Транзисторы"
+  ],
+  "link": "https://www.vishay.com/en/mosfets/",
+  "status": "ok",
+  "hash": "1f75c46f77521d7e33e4ea2604445b1e98ee3ee2",
+  "length": 702218
+ },
+ "Wafer World, Inc.": {
+  "kinds": [
+   "Пластины"
+  ],
+  "link": "https://www.waferworld.com",
+  "status": "ok",
+  "hash": "db9d8128535bba9726c29db3f341078e97911b9d",
+  "length": 8712
+ },
+ "WaferPro": {
+  "kinds": [
+   "Пластины"
+  ],
+  "link": "https://waferpro.com/shop",
+  "status": "unreachable",
+  "error": "[SSL: RECORD_LAYER_FAILURE] record layer failure (_ssl.c:2714)"
+ },
+ "WeEn Semiconductors": {
+  "kinds": [
+   "Транзисторы"
+  ],
+  "link": "https://www.ween-semi.com/",
+  "status": "ok",
+  "hash": "a3a7e179987602f0064b701bad68533f92dd5a75",
+  "length": 11407
+ },
+ "Wolfspeed": {
+  "kinds": [
+   "Транзисторы"
+  ],
+  "link": "https://www.wolfspeed.com/products/power/",
+  "status": "ok",
+  "hash": "23865a680fba23fb4b3d36c410e22d10deaecae2",
+  "length": 538524
+ },
+ "iCowin (Cowin Industry)": {
+  "kinds": [
+   "Химикаты"
+  ],
+  "link": "https://www.icowin.com/ultra-high-purity-electronic-grade-acids-solvents",
+  "status": "ok",
+  "hash": "f2457c91bf0f9b1e879d25cb96bd0f60a11fe533",
+  "length": 21465
+ },
+ "onsemi": {
+  "kinds": [
+   "Транзисторы"
+  ],
+  "link": "https://www.onsemi.com/products/discrete-power-modules/sic-mosfets",
+  "status": "ok",
+  "hash": "f8d8ca984d0e3abc874042f8187c4886e795ae2c",
+  "length": 15351
+ }
+}

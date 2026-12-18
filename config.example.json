@@ -1,0 +1,25 @@
+{
+  "bot_token": "ВСТАВЬТЕ_ТОКЕН_ОТ_BOTFATHER",
+  "chat_id": "",
+  "proxy": "",
+  "interval_hours": 720,
+  "suppliers": [
+    "elcat",
+    "atomfair"
+  ],
+  "subscribers": [],
+  "kp_recipient": "",
+  "company_name": "Название вашей компании",
+  "company_email": "zakupki@example.ru",
+  "smtp_host": "",
+  "smtp_port": 465,
+  "smtp_password": "",
+  "company_sign": "Иванов И.И., начальник отдела закупок",
+  "company_phone": "+7 (900) 000-00-00",
+  "owner_email": "",
+  "kp_mail_to": "",
+  "gmail_script": "",
+  "kp_reply_days": 5,
+  "kp_reply_poll_sec": 30,
+  "session_seconds": 3600
+}

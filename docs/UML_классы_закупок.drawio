@@ -1,0 +1,109 @@
+<mxfile host="app.diagrams.net" agent="Hermes" version="24.7.17" modified="2026-12-18T22:03:03.000Z" type="device">
+  <diagram id="uml-procurement" name="UML — классы">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Zayavka" value="&lt;b&gt;Заявка&lt;/b&gt;&lt;hr&gt;- номер: int&lt;br&gt;- файл: String&lt;br&gt;- подразделение: String&lt;br&gt;- заявитель: String&lt;br&gt;- датаЗаявки: Date&lt;br&gt;- требуемыйСрок: String&lt;br&gt;- контакт: String&lt;br&gt;- статус: СтатусЗаявки&lt;hr&gt;+ закрыть()&lt;br&gt;+ сохранить()" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=8;spacingRight=8;spacingTop=6;spacingBottom=4;fontSize=12;fillColor=#ffffff;strokeColor=#6b7280;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="280" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="Poziciya" value="&lt;b&gt;ПозицияЗаявки&lt;/b&gt;&lt;hr&gt;- наименование: String&lt;br&gt;- количество: String&lt;br&gt;- ТЗ: String&lt;br&gt;- типМатериала: ТипМатериала&lt;hr&gt;+ распознатьТЗ(): Параметры" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=8;spacingRight=8;spacingTop=6;spacingBottom=4;fontSize=12;fillColor=#ffffff;strokeColor=#6b7280;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="390" y="40" width="300" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="Postavshik" value="&lt;b&gt;Поставщик&lt;/b&gt;&lt;hr&gt;- наименование: String&lt;br&gt;- типМатериала: ТипМатериала&lt;br&gt;- страна: String&lt;br&gt;- контакт: String&lt;br&gt;- email: String&lt;br&gt;- сайт: String&lt;br&gt;- срокПоставки: String&lt;br&gt;- ценаДоставки: String&lt;hr&gt;+ номенклатура(): Материал[]" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=8;spacingRight=8;spacingTop=6;spacingBottom=4;fontSize=12;fillColor=#ffffff;strokeColor=#6b7280;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="760" y="40" width="300" height="195" as="geometry" />
+        </mxCell>
+        <mxCell id="Fajl" value="&lt;i&gt;«Word»&lt;/i&gt;&lt;br&gt;&lt;b&gt;ФайлОтветов&lt;/b&gt;&lt;hr&gt;- путь: String&lt;br&gt;- датаСоздания: Date&lt;hr&gt;+ пересобрать()" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=8;spacingRight=8;spacingTop=6;spacingBottom=4;fontSize=12;fillColor=#ffffff;strokeColor=#6b7280;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="40" y="400" width="280" height="119" as="geometry" />
+        </mxCell>
+        <mxCell id="Zapros" value="&lt;b&gt;ЗапросКП&lt;/b&gt;&lt;hr&gt;- номер: int&lt;br&gt;- датаОтправки: DateTime&lt;br&gt;- тема: String&lt;br&gt;- статус: СтатусЗапроса&lt;br&gt;- threadId: String&lt;br&gt;- датаОтвета: DateTime&lt;br&gt;- ответОт: String&lt;hr&gt;+ отправить()&lt;br&gt;+ проверитьОтвет()" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=8;spacingRight=8;spacingTop=6;spacingBottom=4;fontSize=12;fillColor=#ffffff;strokeColor=#6b7280;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="390" y="360" width="300" height="195" as="geometry" />
+        </mxCell>
+        <mxCell id="Otvet" value="&lt;b&gt;ОтветПоставщика&lt;/b&gt;&lt;hr&gt;- дата: DateTime&lt;br&gt;- от: String&lt;br&gt;- текст: String" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=8;spacingRight=8;spacingTop=6;spacingBottom=4;fontSize=12;fillColor=#ffffff;strokeColor=#6b7280;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="390" y="680" width="300" height="91" as="geometry" />
+        </mxCell>
+        <mxCell id="Material" value="&lt;i&gt;«abstract»&lt;/i&gt;&lt;br&gt;&lt;b&gt;Материал&lt;/b&gt;&lt;hr&gt;- наименование: String&lt;br&gt;- цена: String&lt;br&gt;- срокПоставки: String" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=8;spacingRight=8;spacingTop=6;spacingBottom=4;fontSize=12;fillColor=#ffffff;strokeColor=#6b7280;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="760" y="360" width="300" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="Plastina" value="&lt;b&gt;Пластина&lt;/b&gt;&lt;hr&gt;- диаметр: int&lt;br&gt;- толщина: float&lt;br&gt;- проводимость: String" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=8;spacingRight=8;spacingTop=6;spacingBottom=4;fontSize=12;fillColor=#ffffff;strokeColor=#6b7280;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="790" y="560" width="270" height="91" as="geometry" />
+        </mxCell>
+        <mxCell id="Korpus" value="&lt;b&gt;Корпус&lt;/b&gt;&lt;hr&gt;- форм-фактор: String&lt;br&gt;- выводы: int&lt;br&gt;- основание: String" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=8;spacingRight=8;spacingTop=6;spacingBottom=4;fontSize=12;fillColor=#ffffff;strokeColor=#6b7280;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="790" y="680" width="270" height="91" as="geometry" />
+        </mxCell>
+        <mxCell id="Himikat" value="&lt;b&gt;Химикат&lt;/b&gt;&lt;hr&gt;- классЧистоты: String&lt;br&gt;- тип: String" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=8;spacingRight=8;spacingTop=6;spacingBottom=4;fontSize=12;fillColor=#ffffff;strokeColor=#6b7280;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="790" y="800" width="270" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="Tranzistor" value="&lt;b&gt;Транзистор&lt;/b&gt;&lt;hr&gt;- материал: String&lt;br&gt;- напряжение: String&lt;br&gt;- теплопроводность: String" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=8;spacingRight=8;spacingTop=6;spacingBottom=4;fontSize=12;fillColor=#ffffff;strokeColor=#6b7280;fontColor=#111827;" vertex="1" parent="1">
+          <mxGeometry x="790" y="900" width="270" height="91" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6b7280;strokeWidth=1.2;fontSize=10;startArrow=diamond;startFill=1;startSize=9;endArrow=open;endFill=0;exitX=1;exitY=0.35;exitDx=0;exitDy=0;entryX=0;entryY=0.35;entryDx=0;entryDy=0;" edge="1" parent="1" source="Zayavka" target="Poziciya">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n1" value="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#111827;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="330" y="78" width="52" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" value="1..*" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#111827;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="330" y="92" width="52" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6b7280;strokeWidth=1.2;fontSize=10;startArrow=diamond;startFill=1;startSize=9;endArrow=open;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="Zayavka" target="Fajl">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" value="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#111827;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="190" y="300" width="52" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" value="0..1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#111827;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="190" y="388" width="52" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6b7280;strokeWidth=1.2;fontSize=10;endArrow=open;endFill=0;exitX=0.3;exitY=1;exitDx=0;exitDy=0;entryX=0.3;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="Poziciya" target="Zapros">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n5" value="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#111827;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="478" y="250" width="52" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="n6" value="0..*" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#111827;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="478" y="350" width="52" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6b7280;strokeWidth=1.2;fontSize=10;endArrow=open;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="Zapros" target="Otvet">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n7" value="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#111827;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="548" y="590" width="52" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="n8" value="0..*" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#111827;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="548" y="672" width="52" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6b7280;strokeWidth=1.2;fontSize=10;endArrow=open;endFill=0;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="Zapros" target="Postavshik">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n9" value="0..*" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#111827;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="692" y="420" width="52" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="n10" value="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#111827;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="716" y="220" width="52" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="номенклатура" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6b7280;strokeWidth=1.2;fontSize=10;endArrow=open;endFill=0;exitX=0.55;exitY=1;exitDx=0;exitDy=0;entryX=0.55;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="Postavshik" target="Material">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n11" value="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#111827;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="890" y="270" width="52" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="n12" value="0..*" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;fontColor=#111827;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="890" y="350" width="52" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="i1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6b7280;strokeWidth=1.2;fontSize=10;endArrow=block;endFill=0;endSize=10;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.02;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="Plastina" target="Material">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6b7280;strokeWidth=1.2;fontSize=10;endArrow=block;endFill=0;endSize=10;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.02;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="Korpus" target="Material">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6b7280;strokeWidth=1.2;fontSize=10;endArrow=block;endFill=0;endSize=10;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.02;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="Himikat" target="Material">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#6b7280;strokeWidth=1.2;fontSize=10;endArrow=block;endFill=0;endSize=10;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.02;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="Tranzistor" target="Material">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

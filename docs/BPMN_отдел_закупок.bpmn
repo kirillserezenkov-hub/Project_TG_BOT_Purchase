@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="Definitions_Procurement" targetNamespace="http://stormbpmn.com/bpmn" exporter="Hermes BPMN generator">
+  <bpmn:collaboration id="Collaboration_Procurement">
+    <bpmn:participant id="Part_Z" name="Заявитель (подразделение)" processRef="Proc_Z" />
+    <bpmn:participant id="Part_Dept" name="Отдел закупок" processRef="Proc_Dept" />
+    <bpmn:participant id="Part_P" name="Поставщики" processRef="Proc_P" />
+    <bpmn:messageFlow id="MF1" name="заявка .docx" sourceRef="Z_Fill" targetRef="D_Recv" />
+    <bpmn:messageFlow id="MF2" name="уточнение" sourceRef="D_GW1" targetRef="Z_Fix" />
+    <bpmn:messageFlow id="MF3" name="запрос КП" sourceRef="D_Send" targetRef="P_Make" />
+    <bpmn:messageFlow id="MF4" name="КП" sourceRef="P_Make" targetRef="D_Track" />
+  </bpmn:collaboration>
+  <bpmn:process id="Proc_Z" isExecutable="false">
+    <bpmn:startEvent id="Z_Start" name="Потребность" />
+    <bpmn:task id="Z_Fill" name="Заполнить заявку" />
+    <bpmn:task id="Z_Fix" name="Уточнить ТЗ" />
+    <bpmn:sequenceFlow id="F1" sourceRef="Z_Start" targetRef="Z_Fill" />
+    <bpmn:sequenceFlow id="F2" name="повторная подача" sourceRef="Z_Fix" targetRef="Z_Fill" />
+  </bpmn:process>
+  <bpmn:process id="Proc_Dept" isExecutable="false">
+    <bpmn:laneSet id="LaneSet_Dept">
+      <bpmn:lane id="L_B" name="Бот «ЗАКУПЩИК»">
+        <bpmn:flowNodeRef>D_Recv</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>D_GW1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>D_Save</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>D_Report</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>D_Send</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>D_Track</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>D_Close</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="L_S" name="Специалист по закупкам">
+        <bpmn:flowNodeRef>S_Choose</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>S_Analyze</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>S_Contract</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>S_Close</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>S_End</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="L_N" name="Начальник отдела">
+        <bpmn:flowNodeRef>N_Approve</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>N_GW</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>N_Fix</bpmn:flowNodeRef>
+      </bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:serviceTask id="D_Recv" name="Приём и разбор" />
+    <bpmn:exclusiveGateway id="D_GW1" name="ТЗ корректно?" />
+    <bpmn:serviceTask id="D_Save" name="Запись и подбор" />
+    <bpmn:serviceTask id="D_Report" name="Отчёт по возможным поставщикам" />
+    <bpmn:userTask id="S_Choose" name="Выбор поставщиков" />
+    <bpmn:serviceTask id="D_Send" name="Рассылка запросов КП" />
+    <bpmn:serviceTask id="D_Track" name="Отслеживание ответов и перенос в Word-файл" />
+    <bpmn:userTask id="S_Analyze" name="Анализ КП" />
+    <bpmn:userTask id="N_Approve" name="Согласование" />
+    <bpmn:exclusiveGateway id="N_GW" name="Согласовано?" />
+    <bpmn:task id="N_Fix" name="Доработка" />
+    <bpmn:task id="S_Contract" name="Заключение договора" />
+    <bpmn:userTask id="S_Close" name="Закрытие заявки" />
+    <bpmn:serviceTask id="D_Close" name="Запись «Закрыта»" />
+    <bpmn:endEvent id="S_End" name="Завершено" />
+    <bpmn:sequenceFlow id="F3" sourceRef="D_Recv" targetRef="D_GW1" />
+    <bpmn:sequenceFlow id="F4" name="да" sourceRef="D_GW1" targetRef="D_Save" />
+    <bpmn:sequenceFlow id="F5" sourceRef="D_Save" targetRef="D_Report" />
+    <bpmn:sequenceFlow id="F6" sourceRef="D_Report" targetRef="S_Choose" />
+    <bpmn:sequenceFlow id="F7" sourceRef="S_Choose" targetRef="D_Send" />
+    <bpmn:sequenceFlow id="F8" sourceRef="D_Send" targetRef="D_Track" />
+    <bpmn:sequenceFlow id="F9" name="ответ получен" sourceRef="D_Track" targetRef="S_Analyze" />
+    <bpmn:sequenceFlow id="F10" sourceRef="S_Analyze" targetRef="N_Approve" />
+    <bpmn:sequenceFlow id="F11" sourceRef="N_Approve" targetRef="N_GW" />
+    <bpmn:sequenceFlow id="F12" name="да" sourceRef="N_GW" targetRef="S_Contract" />
+    <bpmn:sequenceFlow id="F13" name="нет" sourceRef="N_GW" targetRef="N_Fix" />
+    <bpmn:sequenceFlow id="F14" name="повторный раунд" sourceRef="N_Fix" targetRef="S_Analyze" />
+    <bpmn:sequenceFlow id="F15" sourceRef="S_Contract" targetRef="S_Close" />
+    <bpmn:sequenceFlow id="F16" sourceRef="S_Close" targetRef="D_Close" />
+    <bpmn:sequenceFlow id="F17" sourceRef="D_Close" targetRef="S_End" />
+  </bpmn:process>
+  <bpmn:process id="Proc_P" isExecutable="false">
+    <bpmn:task id="P_Make" name="Подготовка КП" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="Diagram_1">
+    <bpmndi:BPMNPlane id="Plane_1" bpmnElement="Collaboration_Procurement">
+      <bpmndi:BPMNShape id="Part_Z_di" bpmnElement="Part_Z" isHorizontal="true">
+        <dc:Bounds x="150" y="40" width="2340" height="120" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Z_Start_di" bpmnElement="Z_Start" isHorizontal="true">
+        <dc:Bounds x="264" y="82" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Z_Fill_di" bpmnElement="Z_Fill" isHorizontal="true">
+        <dc:Bounds x="375" y="66" width="145" height="68" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Z_Fix_di" bpmnElement="Z_Fix" isHorizontal="true">
+        <dc:Bounds x="540" y="66" width="145" height="68" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="F1_di" bpmnElement="F1">
+        <di:waypoint x="300" y="100" />
+        <di:waypoint x="375" y="100" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F2_di" bpmnElement="F2">
+        <di:waypoint x="540" y="100" />
+        <di:waypoint x="520" y="100" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="485" y="54" width="90" height="12" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="Part_Dept_di" bpmnElement="Part_Dept" isHorizontal="true">
+        <dc:Bounds x="150" y="160" width="2340" height="360" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="L_N_di" bpmnElement="L_N" isHorizontal="true">
+        <dc:Bounds x="180" y="410" width="2300" height="110" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="L_S_di" bpmnElement="L_S" isHorizontal="true">
+        <dc:Bounds x="180" y="300" width="2300" height="110" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="L_B_di" bpmnElement="L_B" isHorizontal="true">
+        <dc:Bounds x="180" y="190" width="2300" height="110" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="D_Recv_di" bpmnElement="D_Recv" isHorizontal="true">
+        <dc:Bounds x="375" y="206" width="145" height="68" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="D_GW1_di" bpmnElement="D_GW1" isHorizontal="true" isMarkerVisible="true">
+        <dc:Bounds x="588" y="215" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="D_Save_di" bpmnElement="D_Save" isHorizontal="true">
+        <dc:Bounds x="705" y="206" width="145" height="68" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="D_Report_di" bpmnElement="D_Report" isHorizontal="true">
+        <dc:Bounds x="870" y="206" width="145" height="68" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Choose_di" bpmnElement="S_Choose" isHorizontal="true">
+        <dc:Bounds x="1035" y="316" width="145" height="68" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="D_Send_di" bpmnElement="D_Send" isHorizontal="true">
+        <dc:Bounds x="1200" y="206" width="145" height="68" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="D_Track_di" bpmnElement="D_Track" isHorizontal="true">
+        <dc:Bounds x="1365" y="206" width="145" height="68" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Analyze_di" bpmnElement="S_Analyze" isHorizontal="true">
+        <dc:Bounds x="1530" y="316" width="145" height="68" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="N_Approve_di" bpmnElement="N_Approve" isHorizontal="true">
+        <dc:Bounds x="1695" y="426" width="145" height="68" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="N_GW_di" bpmnElement="N_GW" isHorizontal="true" isMarkerVisible="true">
+        <dc:Bounds x="1908" y="435" width="50" height="50" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="N_Fix_di" bpmnElement="N_Fix" isHorizontal="true">
+        <dc:Bounds x="2025" y="426" width="145" height="68" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Contract_di" bpmnElement="S_Contract" isHorizontal="true">
+        <dc:Bounds x="1860" y="316" width="145" height="68" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Close_di" bpmnElement="S_Close" isHorizontal="true">
+        <dc:Bounds x="2190" y="316" width="145" height="68" />
+        <bpmndi:BPMNLabel />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="D_Close_di" bpmnElement="D_Close" isHorizontal="true">
+        <dc:Bounds x="2190" y="206" width="145" height="68" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_End_di" bpmnElement="S_End" isHorizontal="true">
+        <dc:Bounds x="2410" y="332" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="F3_di" bpmnElement="F3">
+        <di:waypoint x="520" y="240" />
+        <di:waypoint x="568" y="240" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F4_di" bpmnElement="F4">
+        <di:waypoint x="656" y="240" />
+        <di:waypoint x="705" y="240" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F5_di" bpmnElement="F5">
+        <di:waypoint x="850" y="240" />
+        <di:waypoint x="870" y="240" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F6_di" bpmnElement="F6">
+        <di:waypoint x="1015" y="240" />
+        <di:waypoint x="1015" y="350" />
+        <di:waypoint x="1035" y="350" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F7_di" bpmnElement="F7">
+        <di:waypoint x="1180" y="326" />
+        <di:waypoint x="1180" y="240" />
+        <di:waypoint x="1200" y="240" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F8_di" bpmnElement="F8">
+        <di:waypoint x="1345" y="240" />
+        <di:waypoint x="1365" y="240" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F9_di" bpmnElement="F9">
+        <di:waypoint x="1510" y="240" />
+        <di:waypoint x="1520" y="240" />
+        <di:waypoint x="1520" y="350" />
+        <di:waypoint x="1530" y="350" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1524" y="264" width="71" height="12" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F10_di" bpmnElement="F10">
+        <di:waypoint x="1675" y="350" />
+        <di:waypoint x="1675" y="460" />
+        <di:waypoint x="1695" y="460" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F11_di" bpmnElement="F11">
+        <di:waypoint x="1840" y="460" />
+        <di:waypoint x="1888" y="460" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F12_di" bpmnElement="F12">
+        <di:waypoint x="1932" y="428" />
+        <di:waypoint x="1932" y="384" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F13_di" bpmnElement="F13">
+        <di:waypoint x="1976" y="460" />
+        <di:waypoint x="2025" y="460" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F14_di" bpmnElement="F14">
+        <di:waypoint x="2098" y="494" />
+        <di:waypoint x="2098" y="510" />
+        <di:waypoint x="1603" y="510" />
+        <di:waypoint x="1603" y="384" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1808" y="494" width="87" height="12" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F15_di" bpmnElement="F15">
+        <di:waypoint x="2005" y="350" />
+        <di:waypoint x="2190" y="350" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F16_di" bpmnElement="F16">
+        <di:waypoint x="2262" y="316" />
+        <di:waypoint x="2262" y="274" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F17_di" bpmnElement="F17">
+        <di:waypoint x="2335" y="240" />
+        <di:waypoint x="2360" y="240" />
+        <di:waypoint x="2360" y="350" />
+        <di:waypoint x="2410" y="350" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="Part_P_di" bpmnElement="Part_P" isHorizontal="true">
+        <dc:Bounds x="150" y="520" width="2340" height="120" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="P_Make_di" bpmnElement="P_Make" isHorizontal="true">
+        <dc:Bounds x="1365" y="546" width="145" height="68" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="MF1_di" bpmnElement="MF1">
+        <di:waypoint x="448" y="134" />
+        <di:waypoint x="448" y="206" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="448" y="160" width="63" height="12" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="MF2_di" bpmnElement="MF2">
+        <di:waypoint x="612" y="208" />
+        <di:waypoint x="612" y="134" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="614" y="161" width="52" height="12" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="MF3_di" bpmnElement="MF3">
+        <di:waypoint x="1272" y="274" />
+        <di:waypoint x="1272" y="580" />
+        <di:waypoint x="1365" y="580" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1274" y="410" width="51" height="12" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="MF4_di" bpmnElement="MF4">
+        <di:waypoint x="1438" y="546" />
+        <di:waypoint x="1438" y="274" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="1446" y="394" width="14" height="12" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

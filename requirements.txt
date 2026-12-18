@@ -1,0 +1,7 @@
+# Внешних зависимостей нет — проект использует только стандартную библиотеку Python 3.9+.
+# Python: https://www.python.org/downloads/  (64-бит, для доступа к MS Access)
+#
+# Опционально (только для отправки писем через Gmail API):
+#   google-api-python-client
+#   google-auth-oauthlib
+#   google-auth-httplib2
